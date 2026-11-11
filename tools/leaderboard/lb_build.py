@@ -712,7 +712,7 @@ def level_rewards():
             if pm and not 1 <= int(pm.group(1)) <= 50: raise ValueError('prestige must be p1..p50')
             if not pm and not 2 <= lv <= 99: raise ValueError('level must be 2..99 (or p1.. for a prestige skin)')
             if not re.fullmatch(r'[a-z0-9_]{1,23}', sid): raise ValueError('bad id')
-            if lv in levels: raise ValueError('a second skin for level %d' % lv)
+            if lv in levels and not pm: raise ValueError('a second skin for level %d' % lv)   # (a prestige may have several: one per colour)
             if sid in ids: raise ValueError('id %s is used already' % sid)
             if not name: raise ValueError('no name')
         except (ValueError, IndexError) as e:
