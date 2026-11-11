@@ -328,6 +328,11 @@ def check(sub, g, board_info):
     return None
 
 
+def clean_ver(v):   # the game's version ("0.98.4.1") a run was sent from (kept in state.json only, not published); "" = not said (games before 0.99)
+    v = str(v or '')
+    return v if re.fullmatch(r'\d{1,3}(\.\d{1,4}){1,3}', v) else ''
+
+
 def clean_name(n):
     n = re.sub(r'[^\x20-\x7e]', '', str(n or '')).strip()[:24]
     return n or 'Player'
@@ -528,7 +533,7 @@ def ch_file(state, m, sub, g, data):
         os.makedirs(os.path.dirname(os.path.join(LB, gp)), exist_ok=True)
         open(os.path.join(LB, gp), 'wb').write(data)
         c['entries'][pid] = {'name': clean_name(sub.get('name')), 'time_ms': int(sub['time_ms']), 'car': ghost_car(g, int(sub.get('car', -1))),
-                             'date': m['timestamp'][:10], 'msg': m['id'], 'ghost': gp}
+                             'date': m['timestamp'][:10], 'msg': m['id'], 'ghost': gp, 'ver': clean_ver(sub.get('ver'))}
         out.append(ch['id'])
     return out
 
@@ -942,7 +947,7 @@ def main():
         os.makedirs(gdir, exist_ok=True)
         open(os.path.join(gdir, pid + '.idg'), 'wb').write(data)
         b['entries'][pid] = {'name': clean_name(sub.get('name')), 'time_ms': int(sub['time_ms']), 'car': ghost_car(g, int(sub.get('car', -1))),
-                             'game': str(sub.get('game', ''))[:2], 'date': m['timestamp'][:10], 'msg': m['id'],
+                             'game': str(sub.get('game', ''))[:2], 'ver': clean_ver(sub.get('ver')), 'date': m['timestamp'][:10], 'msg': m['id'],
                              'ghost': 'ghosts/%s/%s.idg' % (board_key, pid)}
         b['lens'] = (b['lens'] + [round(g['length'], 1)])[-50:]
         added += 1
