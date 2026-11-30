@@ -294,10 +294,10 @@
     "steam": "",
     "steam_verified": false,
     "name": "GARAXE",
-    "time_ms": 222566,
+    "time_ms": 216000,
     "car": 0,
     "game": "en",
-    "date": "2026-11-17",
+    "date": "2026-11-29",
     "ghost": "ghosts/akina-1/de3075b68c60a06b.idg"
    }
   ]
@@ -1094,6 +1094,19 @@
     "game": "en",
     "date": "2026-11-16",
     "ghost": "ghosts/tuchisaka-0/b46085569295d65f.idg"
+   },
+   {
+    "rank": 2,
+    "pid": "dd75487c3aacaeab",
+    "shown": "GTEKNG #dd75",
+    "steam": "",
+    "steam_verified": false,
+    "name": "GTEKNG",
+    "time_ms": 189100,
+    "car": 29,
+    "game": "jp",
+    "date": "2026-11-30",
+    "ghost": "ghosts/tuchisaka-0/dd75487c3aacaeab.idg"
    }
   ]
  },

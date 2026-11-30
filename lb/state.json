@@ -1,5 +1,5 @@
 {
- "last_id": "1576651115234332832",
+ "last_id": "1576752782227280034",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -1147,7 +1147,8 @@
    ],
    "lens": [
     7592.2,
-    7600.7
+    7600.7,
+    7538.3
    ],
    "entries": {
     "5168fd241b77a365": {
@@ -1162,11 +1163,11 @@
     },
     "de3075b68c60a06b": {
      "name": "GARAXE",
-     "time_ms": 222566,
+     "time_ms": 216000,
      "car": 0,
      "game": "en",
-     "date": "2026-11-17",
-     "msg": "1572278002903941193",
+     "date": "2026-11-29",
+     "msg": "1576730663292375102",
      "ghost": "ghosts/akina-1/de3075b68c60a06b.idg",
      "car_from_model": 1
     }
@@ -1254,7 +1255,8 @@
    ],
    "lens": [
     6763.5,
-    6748.0
+    6748.0,
+    6688.1
    ],
    "entries": {
     "b46085569295d65f": {
@@ -1265,6 +1267,16 @@
      "date": "2026-11-16",
      "msg": "1571981104464920676",
      "ghost": "ghosts/tuchisaka-0/b46085569295d65f.idg",
+     "car_from_model": 1
+    },
+    "dd75487c3aacaeab": {
+     "name": "GTEKNG",
+     "time_ms": 189100,
+     "car": 29,
+     "game": "jp",
+     "date": "2026-11-30",
+     "msg": "1576752782227280034",
+     "ghost": "ghosts/tuchisaka-0/dd75487c3aacaeab.idg",
      "car_from_model": 1
     }
    }
@@ -1497,6 +1509,9 @@
   ],
   "de1bb77e992ca1a9": [
    "Sleevee"
+  ],
+  "dd75487c3aacaeab": [
+   "GTEKNG"
   ]
  },
  "steam": {
@@ -1872,15 +1887,15 @@
   },
   "dd75487c3aacaeab": {
    "pic": 1,
-   "car": -1,
-   "cards": 0,
+   "car": 29,
+   "cards": 1,
    "play_h": 0,
    "name": "GTEKNG",
    "bio": "",
-   "car_img": "",
+   "car_img": "3f3361603f66552eace6f09526f2908e",
    "discord": "",
-   "xp": 0,
-   "at": 1795239106
+   "xp": 1128,
+   "at": 1795997557
   },
   "8bdc45452680df48": {
    "pic": 1,
@@ -2318,6 +2333,8 @@
   "d-2026-11-26": "champion",
   "d-2026-11-27": "champion",
   "d-2026-11-28": "champion",
-  "d-2026-11-29": "champion"
+  "d-2026-11-29": "champion",
+  "d-2026-11-30": "champion",
+  "w-2026-W49": "sunburst"
  }
 }

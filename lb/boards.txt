@@ -24,7 +24,7 @@ E	2	BLACKLIST	196433	23	5168fd241b77a365	ghosts/akina-0/5168fd241b77a365.idg	202
 E	3	GARAXE	206900	0	de3075b68c60a06b	ghosts/akina-0/de3075b68c60a06b.idg	2026-11-17		
 B	akina-1	akina	Akina uphill
 E	1	BLACKLIST	205766	23	5168fd241b77a365	ghosts/akina-1/5168fd241b77a365.idg	2026-11-12		
-E	2	GARAXE	222566	0	de3075b68c60a06b	ghosts/akina-1/de3075b68c60a06b.idg	2026-11-17		
+E	2	GARAXE	216000	0	de3075b68c60a06b	ghosts/akina-1/de3075b68c60a06b.idg	2026-11-29		
 B	akina-1-wet	akina	Akina uphill (wet)
 E	1	GARAXE	221666	0	de3075b68c60a06b	ghosts/akina-1-wet/de3075b68c60a06b.idg	2026-11-23		
 B	iroha-0	iroha	Iroha downhill
@@ -91,6 +91,7 @@ B	syoumaru-0	syoumaru	Syoumaru downhill
 E	1	BigCheeseSniffa	180133	8	5e26d14fd9e0bd2c	ghosts/syoumaru-0/5e26d14fd9e0bd2c.idg	2026-11-15		
 B	tuchisaka-0	tuchisaka	Tuchisaka uphill
 E	1	Cassandra	185700	10	b46085569295d65f	ghosts/tuchisaka-0/b46085569295d65f.idg	2026-11-16	76561198289153961	1
+E	2	GTEKNG	189100	29	dd75487c3aacaeab	ghosts/tuchisaka-0/dd75487c3aacaeab.idg	2026-11-30		
 B	usui-0	usui	Usui
 E	1	BLACKLIST	180833	23	5168fd241b77a365	ghosts/usui-0/5168fd241b77a365.idg	2026-11-08		
 E	2	Alex.Kirch	189966	21	ea03af8d21d8415e	ghosts/usui-0/ea03af8d21d8415e.idg	2026-10-29	76561198064983234	1
@@ -156,7 +157,7 @@ P	d11124014e323aa6	1	-1	0	0	BL4ck0uT _YuGi						0	9160c54d55c90cda53b1b55c8d7490
 P	d8e9402c172d126a	1	0	0	0	Lone						0	b639add30391b3281e4223d7296f3695f1a1446fe313b0343fa21dfb7cd212d9de705faa9f5907140317b2db9597fa0b18114479b1abb68f758acdf666f68806
 P	dbbde3ded80d1c83	1	-1	0	0	Ueno						0	4a8b19b3af5e4bd6af18ff7c3b4bd1f2c964ed74aee0a112392fa10769d499296f94e8adb7edecc8e58584f7d04004735cf3a54a79ca36121bbe6ee670474f3f
 P	dd0ff6704e4ed00e	1	34	1	0	ADZ						0	69f9f7935b2f6d02af9e7e4e40f9c33f3ede89ef6caa80caa43b00e80e8aa2b22fd6ff470d993423f3fbaa0195162c756a8ebc0a35c0c3afe83ae4522935f16e
-P	dd75487c3aacaeab	1	-1	0	0	GTEKNG						0	43cc2bedc87c5b4abc5f3413ba54a52932b9fc297acaa7a5054b70f1021a567e7da6bc5725c06504484701d2a9ab44b0054d97beb88e608916a585820aa60fdb
+P	dd75487c3aacaeab	1	29	1	0	GTEKNG		3f3361603f66552eace6f09526f2908e				1128	43cc2bedc87c5b4abc5f3413ba54a52932b9fc297acaa7a5054b70f1021a567e7da6bc5725c06504484701d2a9ab44b0054d97beb88e608916a585820aa60fdb
 P	de1bb77e992ca1a9	1	8	0	0	Sleevee		812cd78a33378149241a9292b7614459				579	519c28e5793cdce2c9284bcbed680da8446b987690bc4771daf52bd61dea00e34c75c6204193dd02ddbb8e4aa242e73fb9d4e0c4cb0dbb9c9741af88665f02e1
 P	de3075b68c60a06b	1	0	7	0	GARAXE		e35126e1216ce1b6097c1095858d23de				0	740f19594adc1404409b6460f07af804c71072a518950a417ff97bcf225fb646782d35e383e5bc089f4f9a0a7719aaf2401347e75f85529de05958202261043b
 P	e0fc86715d74f22f	1	-1	0	0	Jonas Savimbi						0	1cd990dc4624e8c15cb02b5a19b3e9a7cecd5a7708e027c92dc2dad6a4ffbb59cdcdb8ef44adbebdc3e957a743a88020690f581158fdbecf96bdd81e530590a9
@@ -166,11 +167,10 @@ P	fb6457d17ea6e509	1	-1	7	10800	SeAshe						0	fb9e0344890be0b118f913577c1419c999
 P	fe5cdccfe44c1bac	1	-1	0	0	pysinixx						0	23fac3c22a7cec86e8b030fa1f54d0c8b1e97a24d59a5f88c061697d37220824b914fd230c25c5e5ffb36be9ab06579c0757b0c152bb0e07e7574424f1876a09
 P	ff5e1d4ab8212396	1	-1	0	0	fvx						0	8e84e3805516f98db8d2c884954f0bfd5cce1a78dc40e090963beced451bf5330c2bdf9a77a411daf58d4293d5ca62ec7adbc31aac9e5b3893ca05c20986f96b
 P	ffbe4156772f9fc4	1	0	0	0	Nüch		d235d9a817f6808d9e4ee4c6884d101c				0	c6601acf302f6a28dab2f91e6ee2c005bb6035a1dcaab0c1e91f452c96ae6083e802310ca6d27916d0d34670053ef96f42e14579bcaf9c7e90c1255cd8513b4d
-C	d-2026-11-29	daily	Tsuchisaka uphill, night	tuchisaka-0	night	7	0	1795910400	1795996800	on	0	champion	Champion
-C	w-2026-W48	weekly	Shomaru uphill, day	syoumaru-1	day	6	1	1795392000	1795996800	on	0	sunburst	Sunburst
-C	d-2026-11-28	daily	Akagi downhill, day	akagi-0	day	2	0	1795824000	1795910400	over	0	champion	Champion
-C	w-2026-W47	weekly	Tsuchisaka uphill, night	tuchisaka-0	night	7	0	1794787200	1795392000	over	1	sunburst	Sunburst
-R	1	Cassandra	185700	10	b46085569295d65f	ghosts/ch/w-2026-W47/b46085569295d65f.idg	2026-11-16	76561198289153961	1
+C	d-2026-11-30	daily	Myogi, night	myougi-0	night	0	0	1795996800	1796083200	on	0	champion	Champion
+C	w-2026-W49	weekly	Akina uphill, day	akina-1	day	3	1	1795996800	1796601600	on	0	sunburst	Sunburst
+C	d-2026-11-29	daily	Tsuchisaka uphill, night	tuchisaka-0	night	7	0	1795910400	1795996800	over	0	champion	Champion
+C	w-2026-W48	weekly	Shomaru uphill, day	syoumaru-1	day	6	1	1795392000	1795996800	over	0	sunburst	Sunburst
 K	checker	streak	Tilted checker
 K	camo_digital	streak	Digital camo
 K	twotone_black	streak	Two-tone (panda)
