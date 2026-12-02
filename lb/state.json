@@ -1,5 +1,5 @@
 {
- "last_id": "1576752782227280034",
+ "last_id": "1577641145394012180",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -212,8 +212,6 @@
     -1.7999999523162842
    ],
    "lens": [
-    9714.1,
-    9776.4,
     9644.4,
     9629.8,
     9632.6,
@@ -261,7 +259,9 @@
     9712.2,
     9732.8,
     9791.2,
-    9772.3
+    9772.3,
+    9830.3,
+    9790.2
    ],
    "entries": {
     "b46085569295d65f": {
@@ -582,6 +582,26 @@
      "date": "2026-11-29",
      "msg": "1576571850190880950",
      "ghost": "ghosts/myougi-0/de1bb77e992ca1a9.idg",
+     "car_from_model": 1
+    },
+    "f270b90d4fd3f4b3": {
+     "name": "Vulveeta",
+     "time_ms": 191766,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-02",
+     "msg": "1577553795292991558",
+     "ghost": "ghosts/myougi-0/f270b90d4fd3f4b3.idg",
+     "car_from_model": 1
+    },
+    "529517e62d548ca6": {
+     "name": "Mento",
+     "time_ms": 189100,
+     "car": 8,
+     "game": "jp",
+     "date": "2026-12-02",
+     "msg": "1577567084387377204",
+     "ghost": "ghosts/myougi-0/529517e62d548ca6.idg",
      "car_from_model": 1
     }
    }
@@ -1148,7 +1168,8 @@
    "lens": [
     7592.2,
     7600.7,
-    7538.3
+    7538.3,
+    7567.1
    ],
    "entries": {
     "5168fd241b77a365": {
@@ -1169,6 +1190,16 @@
      "date": "2026-11-29",
      "msg": "1576730663292375102",
      "ghost": "ghosts/akina-1/de3075b68c60a06b.idg",
+     "car_from_model": 1
+    },
+    "62673c9b4efc2bc9": {
+     "name": "Mendino",
+     "time_ms": 235566,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-02",
+     "msg": "1577519405011570730",
+     "ghost": "ghosts/akina-1/62673c9b4efc2bc9.idg",
      "car_from_model": 1
     }
    }
@@ -1378,7 +1409,9 @@
   "491b04b4edf76801": "2ea81bea807e39055619f81263ed71e0bce617611c499e8ebd2b2be4d239bab07305c55bc54dd45919cc7a5c0c5f63051f6ceb0f6253e4452d8234daa79bc8fb",
   "ff5e1d4ab8212396": "8e84e3805516f98db8d2c884954f0bfd5cce1a78dc40e090963beced451bf5330c2bdf9a77a411daf58d4293d5ca62ec7adbc31aac9e5b3893ca05c20986f96b",
   "23aaf6798cb10e3e": "8e4bbc04b8f5a6d8d3dc9c1e0c7305dc0af457233e41508ac7ea96d78a4e3c44ed390c9f9b304dc9f360f9e09cb3760b050d257e058291ce722dd60b6329cada",
-  "de1bb77e992ca1a9": "519c28e5793cdce2c9284bcbed680da8446b987690bc4771daf52bd61dea00e34c75c6204193dd02ddbb8e4aa242e73fb9d4e0c4cb0dbb9c9741af88665f02e1"
+  "de1bb77e992ca1a9": "519c28e5793cdce2c9284bcbed680da8446b987690bc4771daf52bd61dea00e34c75c6204193dd02ddbb8e4aa242e73fb9d4e0c4cb0dbb9c9741af88665f02e1",
+  "62673c9b4efc2bc9": "1b8f437c48219b59ead862a389e1320f5e3cb142c50f1e23e77a0fe256fec048de216edd685a8d6a4dac8fde4caf472118277335797659946084cbc153447f61",
+  "529517e62d548ca6": "2b8bdd383096491f95111be4051551f223d55c313b53afb56540f0caf23e6c2ecf9358cf45886f993580dd3c5434cf34b27454089386cc59920e67105a572b0b"
  },
  "names": {
   "b46085569295d65f": [
@@ -1512,6 +1545,15 @@
   ],
   "dd75487c3aacaeab": [
    "GTEKNG"
+  ],
+  "62673c9b4efc2bc9": [
+   "Mendino"
+  ],
+  "f270b90d4fd3f4b3": [
+   "Vulveeta"
+  ],
+  "529517e62d548ca6": [
+   "Mento"
   ]
  },
  "steam": {
@@ -1660,13 +1702,15 @@
   },
   "7bef37ad91d8806b": {
    "pic": 1,
-   "car": 24,
-   "cards": 2,
-   "play_h": 0,
+   "car": 7,
+   "cards": 4,
+   "play_h": 1,
    "name": "Giogio",
    "bio": "",
-   "car_img": "8626a45fab6773f29f6bc0ac65083201",
-   "discord": ""
+   "car_img": "998bf936fffe3808f1736c1043496422",
+   "discord": "",
+   "xp": 0,
+   "at": 1796209360
   },
   "7876c31e772509fa": {
    "pic": 1,
@@ -2072,10 +2116,10 @@
    "play_h": 0,
    "name": "Vulveeta",
    "bio": "",
-   "car_img": "",
+   "car_img": "48dbb450ddf68b88dc515fb76fa04e7d",
    "discord": "",
-   "xp": 0,
-   "at": 1795558912
+   "xp": 521,
+   "at": 1796188533
   },
   "d8e9402c172d126a": {
    "pic": 1,
@@ -2148,6 +2192,30 @@
    "discord": "",
    "xp": 579,
    "at": 1795954422
+  },
+  "62673c9b4efc2bc9": {
+   "pic": 1,
+   "car": 2,
+   "cards": 0,
+   "play_h": 0,
+   "name": "Mendino",
+   "bio": "",
+   "car_img": "c7b961fee5c7b30e3df72e420d9175ca",
+   "discord": "",
+   "xp": 1034,
+   "at": 1796180909
+  },
+  "529517e62d548ca6": {
+   "pic": 1,
+   "car": 8,
+   "cards": 1,
+   "play_h": 0,
+   "name": "Mento",
+   "bio": "",
+   "car_img": "52e33fddb14cbadaa06b69fd2d9abcd2",
+   "discord": "",
+   "xp": 539,
+   "at": 1796191798
   }
  },
  "bans": {},
@@ -2306,6 +2374,26 @@
      "car_from_model": 1
     }
    }
+  },
+  "w-2026-W49": {
+   "kind": "weekly",
+   "course": "akina",
+   "dir": 1,
+   "cond": "day",
+   "board": "akina-1",
+   "start": 1795996800,
+   "end": 1796601600,
+   "entries": {
+    "62673c9b4efc2bc9": {
+     "name": "Mendino",
+     "time_ms": 235566,
+     "car": 0,
+     "date": "2026-12-02",
+     "msg": "1577519405011570730",
+     "ghost": "ghosts/ch/w-2026-W49/62673c9b4efc2bc9.idg",
+     "car_from_model": 1
+    }
+   }
   }
  },
  "ch_skins": {
@@ -2337,6 +2425,7 @@
   "d-2026-11-29": "champion",
   "d-2026-11-30": "champion",
   "w-2026-W49": "sunburst",
-  "d-2026-12-01": "champion"
+  "d-2026-12-01": "champion",
+  "d-2026-12-02": "champion"
  }
 }

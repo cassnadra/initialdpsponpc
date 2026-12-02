@@ -1,16 +1,16 @@
 {
- "now": 1796151868,
+ "now": 1796225634,
  "current": [
   {
-   "id": "d-2026-12-01",
+   "id": "d-2026-12-02",
    "kind": "daily",
-   "label": "Akagi uphill, day",
-   "board": "akagi-1",
+   "label": "Myogi (reverse), day",
+   "board": "myougi-1",
    "cond": "day",
-   "course": "akagi",
+   "course": "myougi",
    "dir": 1,
-   "start": 1796083200,
-   "end": 1796169600,
+   "start": 1796169600,
+   "end": 1796256000,
    "skin": "champion",
    "skin_name": "Champion",
    "drivers": 0,
@@ -28,21 +28,33 @@
    "end": 1796601600,
    "skin": "sunburst",
    "skin_name": "Sunburst",
-   "drivers": 0,
-   "entries": []
+   "drivers": 1,
+   "entries": [
+    {
+     "rank": 1,
+     "pid": "62673c9b4efc2bc9",
+     "shown": "Mendino #6267",
+     "steam": "",
+     "name": "Mendino",
+     "time_ms": 235566,
+     "car": 0,
+     "date": "2026-12-02",
+     "ghost": "ghosts/ch/w-2026-W49/62673c9b4efc2bc9.idg"
+    }
+   ]
   }
  ],
  "recent": [
   {
-   "id": "d-2026-11-30",
+   "id": "d-2026-12-01",
    "kind": "daily",
-   "label": "Myogi, night",
-   "board": "myougi-0",
-   "cond": "night",
-   "course": "myougi",
-   "dir": 0,
-   "start": 1795996800,
-   "end": 1796083200,
+   "label": "Akagi uphill, day",
+   "board": "akagi-1",
+   "cond": "day",
+   "course": "akagi",
+   "dir": 1,
+   "start": 1796083200,
+   "end": 1796169600,
    "skin": "champion",
    "skin_name": "Champion",
    "drivers": 0,

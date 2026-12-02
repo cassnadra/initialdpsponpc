@@ -299,6 +299,19 @@
     "game": "en",
     "date": "2026-11-29",
     "ghost": "ghosts/akina-1/de3075b68c60a06b.idg"
+   },
+   {
+    "rank": 3,
+    "pid": "62673c9b4efc2bc9",
+    "shown": "Mendino #6267",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Mendino",
+    "time_ms": 235566,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-02",
+    "ghost": "ghosts/akina-1/62673c9b4efc2bc9.idg"
    }
   ]
  },
@@ -677,6 +690,19 @@
    },
    {
     "rank": 25,
+    "pid": "529517e62d548ca6",
+    "shown": "Mento #5295",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Mento",
+    "time_ms": 189100,
+    "car": 8,
+    "game": "jp",
+    "date": "2026-12-02",
+    "ghost": "ghosts/myougi-0/529517e62d548ca6.idg"
+   },
+   {
+    "rank": 26,
     "pid": "ec39ad52dee6b67e",
     "shown": "Mainha #ec39",
     "steam": "",
@@ -689,7 +715,7 @@
     "ghost": "ghosts/myougi-0/ec39ad52dee6b67e.idg"
    },
    {
-    "rank": 26,
+    "rank": 27,
     "pid": "dd0ff6704e4ed00e",
     "shown": "ADZ #dd0f",
     "steam": "",
@@ -702,7 +728,7 @@
     "ghost": "ghosts/myougi-0/dd0ff6704e4ed00e.idg"
    },
    {
-    "rank": 27,
+    "rank": 28,
     "pid": "23a1d569341162c9",
     "shown": "SupaChill #23a1",
     "steam": "",
@@ -715,7 +741,20 @@
     "ghost": "ghosts/myougi-0/23a1d569341162c9.idg"
    },
    {
-    "rank": 28,
+    "rank": 29,
+    "pid": "f270b90d4fd3f4b3",
+    "shown": "Vulveeta #f270",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Vulveeta",
+    "time_ms": 191766,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-02",
+    "ghost": "ghosts/myougi-0/f270b90d4fd3f4b3.idg"
+   },
+   {
+    "rank": 30,
     "pid": "d11124014e323aa6",
     "shown": "BL4ck0uT _YuGi #d111",
     "steam": "",
@@ -728,7 +767,7 @@
     "ghost": "ghosts/myougi-0/d11124014e323aa6.idg"
    },
    {
-    "rank": 29,
+    "rank": 31,
     "pid": "55f9aa565f92c636",
     "shown": "XShadowVileX #55f9",
     "steam": "",
@@ -741,7 +780,7 @@
     "ghost": "ghosts/myougi-0/55f9aa565f92c636.idg"
    },
    {
-    "rank": 30,
+    "rank": 32,
     "pid": "7876c31e772509fa",
     "shown": "red #7876",
     "steam": "",
@@ -754,7 +793,7 @@
     "ghost": "ghosts/myougi-0/7876c31e772509fa.idg"
    },
    {
-    "rank": 31,
+    "rank": 33,
     "pid": "d12b5b8cd5ac2eef",
     "shown": "sons of flowers #d12b",
     "steam": "",
@@ -767,7 +806,7 @@
     "ghost": "ghosts/myougi-0/d12b5b8cd5ac2eef.idg"
    },
    {
-    "rank": 32,
+    "rank": 34,
     "pid": "39d5ce16112c1a3b",
     "shown": "Awarer #39d5",
     "steam": "",
