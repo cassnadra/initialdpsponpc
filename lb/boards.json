@@ -817,6 +817,19 @@
     "game": "jp",
     "date": "2026-11-19",
     "ghost": "ghosts/myougi-0/39d5ce16112c1a3b.idg"
+   },
+   {
+    "rank": 35,
+    "pid": "97d81cce5feec2e7",
+    "shown": "LoLaTiOn #97d8",
+    "steam": "",
+    "steam_verified": false,
+    "name": "LoLaTiOn",
+    "time_ms": 199233,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-02",
+    "ghost": "ghosts/myougi-0/97d81cce5feec2e7.idg"
    }
   ]
  },
@@ -910,6 +923,19 @@
    },
    {
     "rank": 6,
+    "pid": "97d81cce5feec2e7",
+    "shown": "LoLaTiOn #97d8",
+    "steam": "",
+    "steam_verified": false,
+    "name": "LoLaTiOn",
+    "time_ms": 185466,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-02",
+    "ghost": "ghosts/myougi-1/97d81cce5feec2e7.idg"
+   },
+   {
+    "rank": 7,
     "pid": "f81adc2ff759ed26",
     "shown": "sirex #f81a",
     "steam": "",
@@ -922,7 +948,7 @@
     "ghost": "ghosts/myougi-1/f81adc2ff759ed26.idg"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "pid": "798da52dbb827e1c",
     "shown": "PRZ2K0 #798d",
     "steam": "",
@@ -935,7 +961,7 @@
     "ghost": "ghosts/myougi-1/798da52dbb827e1c.idg"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "pid": "ea03af8d21d8415e",
     "shown": "Alex.Kirch (Steam)",
     "steam": "76561198064983234",
@@ -948,7 +974,7 @@
     "ghost": "ghosts/myougi-1/ea03af8d21d8415e.idg"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "pid": "cb291afb8872aabc",
     "shown": "MATphantom #cb29",
     "steam": "",
@@ -961,7 +987,7 @@
     "ghost": "ghosts/myougi-1/cb291afb8872aabc.idg"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "pid": "8e25cd5465651786",
     "shown": "VVarcolac #8e25",
     "steam": "",
@@ -974,7 +1000,7 @@
     "ghost": "ghosts/myougi-1/8e25cd5465651786.idg"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "pid": "55f9aa565f92c636",
     "shown": "XShadowVileX #55f9",
     "steam": "",
@@ -987,7 +1013,7 @@
     "ghost": "ghosts/myougi-1/55f9aa565f92c636.idg"
    },
    {
-    "rank": 12,
+    "rank": 13,
     "pid": "741935540f631fb4",
     "shown": "Penguin #7419",
     "steam": "",
@@ -1000,7 +1026,7 @@
     "ghost": "ghosts/myougi-1/741935540f631fb4.idg"
    },
    {
-    "rank": 13,
+    "rank": 14,
     "pid": "de3075b68c60a06b",
     "shown": "GARAXE #de30",
     "steam": "",
@@ -1013,7 +1039,7 @@
     "ghost": "ghosts/myougi-1/de3075b68c60a06b.idg"
    },
    {
-    "rank": 14,
+    "rank": 15,
     "pid": "0bbe2ad8c59307dd",
     "shown": "BusterWolf #0bbe",
     "steam": "",
@@ -1026,7 +1052,7 @@
     "ghost": "ghosts/myougi-1/0bbe2ad8c59307dd.idg"
    },
    {
-    "rank": 15,
+    "rank": 16,
     "pid": "60f0b3ebbbf7d46a",
     "shown": "Evil Night #60f0",
     "steam": "",
@@ -1039,7 +1065,7 @@
     "ghost": "ghosts/myougi-1/60f0b3ebbbf7d46a.idg"
    },
    {
-    "rank": 16,
+    "rank": 17,
     "pid": "4426c121d62b8f7f",
     "shown": ">.< Fuz #4426",
     "steam": "",
@@ -1052,7 +1078,20 @@
     "ghost": "ghosts/myougi-1/4426c121d62b8f7f.idg"
    },
    {
-    "rank": 17,
+    "rank": 18,
+    "pid": "62673c9b4efc2bc9",
+    "shown": "Mendino #6267",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Mendino",
+    "time_ms": 192200,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-02",
+    "ghost": "ghosts/myougi-1/62673c9b4efc2bc9.idg"
+   },
+   {
+    "rank": 19,
     "pid": "23a1d569341162c9",
     "shown": "SupaChill #23a1",
     "steam": "",
@@ -1065,7 +1104,7 @@
     "ghost": "ghosts/myougi-1/23a1d569341162c9.idg"
    },
    {
-    "rank": 18,
+    "rank": 20,
     "pid": "1a734c3b3debfca8",
     "shown": "driver #1a73",
     "steam": "",

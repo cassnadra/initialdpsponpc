@@ -22,17 +22,27 @@
   "daily_wins": 1,
   "weekly_wins": 0
  },
- "f341e22f0a0d3a93": {
+ "62673c9b4efc2bc9": {
   "skins": [
    "flames"
   ],
-  "streak": 0,
-  "dailies": 0,
+  "streak": 1,
+  "dailies": 1,
   "weeklies": 1,
   "daily_wins": 0,
   "weekly_wins": 0
  },
- "62673c9b4efc2bc9": {
+ "97d81cce5feec2e7": {
+  "skins": [
+   "champion"
+  ],
+  "streak": 1,
+  "dailies": 1,
+  "weeklies": 0,
+  "daily_wins": 1,
+  "weekly_wins": 0
+ },
+ "f341e22f0a0d3a93": {
   "skins": [
    "flames"
   ],

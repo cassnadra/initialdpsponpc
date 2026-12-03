@@ -1,5 +1,5 @@
 {
- "last_id": "1577641145394012180",
+ "last_id": "1577827674884153364",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -212,7 +212,6 @@
     -1.7999999523162842
    ],
    "lens": [
-    9644.4,
     9629.8,
     9632.6,
     9755.1,
@@ -261,7 +260,8 @@
     9791.2,
     9772.3,
     9830.3,
-    9790.2
+    9790.2,
+    9749.7
    ],
    "entries": {
     "b46085569295d65f": {
@@ -603,6 +603,16 @@
      "msg": "1577567084387377204",
      "ghost": "ghosts/myougi-0/529517e62d548ca6.idg",
      "car_from_model": 1
+    },
+    "97d81cce5feec2e7": {
+     "name": "LoLaTiOn",
+     "time_ms": 199233,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-02",
+     "msg": "1577770102898692290",
+     "ghost": "ghosts/myougi-0/97d81cce5feec2e7.idg",
+     "car_from_model": 1
     }
    }
   },
@@ -680,7 +690,9 @@
     9792.0,
     9778.2,
     9772.8,
-    9754.1
+    9754.1,
+    9765.3,
+    9708.1
    ],
    "entries": {
     "b46085569295d65f": {
@@ -861,6 +873,26 @@
      "date": "2026-11-19",
      "msg": "1572931276283838475",
      "ghost": "ghosts/myougi-1/de3075b68c60a06b.idg",
+     "car_from_model": 1
+    },
+    "97d81cce5feec2e7": {
+     "name": "LoLaTiOn",
+     "time_ms": 185466,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-02",
+     "msg": "1577771038501245101",
+     "ghost": "ghosts/myougi-1/97d81cce5feec2e7.idg",
+     "car_from_model": 1
+    },
+    "62673c9b4efc2bc9": {
+     "name": "Mendino",
+     "time_ms": 192200,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-02",
+     "msg": "1577827568323797144",
+     "ghost": "ghosts/myougi-1/62673c9b4efc2bc9.idg",
      "car_from_model": 1
     }
    }
@@ -1411,7 +1443,9 @@
   "23aaf6798cb10e3e": "8e4bbc04b8f5a6d8d3dc9c1e0c7305dc0af457233e41508ac7ea96d78a4e3c44ed390c9f9b304dc9f360f9e09cb3760b050d257e058291ce722dd60b6329cada",
   "de1bb77e992ca1a9": "519c28e5793cdce2c9284bcbed680da8446b987690bc4771daf52bd61dea00e34c75c6204193dd02ddbb8e4aa242e73fb9d4e0c4cb0dbb9c9741af88665f02e1",
   "62673c9b4efc2bc9": "1b8f437c48219b59ead862a389e1320f5e3cb142c50f1e23e77a0fe256fec048de216edd685a8d6a4dac8fde4caf472118277335797659946084cbc153447f61",
-  "529517e62d548ca6": "2b8bdd383096491f95111be4051551f223d55c313b53afb56540f0caf23e6c2ecf9358cf45886f993580dd3c5434cf34b27454089386cc59920e67105a572b0b"
+  "529517e62d548ca6": "2b8bdd383096491f95111be4051551f223d55c313b53afb56540f0caf23e6c2ecf9358cf45886f993580dd3c5434cf34b27454089386cc59920e67105a572b0b",
+  "97d81cce5feec2e7": "a2ab7cdbb225b36116819025fec89cdde027a0ad6e3ac6fe396ad9d6739e9837832cc1673b0c251c42cbee157b42acc9a13da43eac5ddee9835da9f12aa25029",
+  "765a4ee3baf84bfd": "092d2ad8e2f392b3c5c2bbfe35d82a572c94e2689bfb7b20531ec54c987d9eed1b59a9bea5704f87bd586d7aadaaff4ed8a889e8a07c7c6060b9470c26438f2e"
  },
  "names": {
   "b46085569295d65f": [
@@ -1554,6 +1588,9 @@
   ],
   "529517e62d548ca6": [
    "Mento"
+  ],
+  "97d81cce5feec2e7": [
+   "LoLaTiOn"
   ]
  },
  "steam": {
@@ -2195,15 +2232,15 @@
   },
   "62673c9b4efc2bc9": {
    "pic": 1,
-   "car": 2,
-   "cards": 0,
+   "car": 0,
+   "cards": 1,
    "play_h": 0,
    "name": "Mendino",
    "bio": "",
    "car_img": "c7b961fee5c7b30e3df72e420d9175ca",
    "discord": "",
-   "xp": 1034,
-   "at": 1796180909
+   "xp": 2389,
+   "at": 1796253832
   },
   "529517e62d548ca6": {
    "pic": 1,
@@ -2216,6 +2253,30 @@
    "discord": "",
    "xp": 539,
    "at": 1796191798
+  },
+  "97d81cce5feec2e7": {
+   "pic": 1,
+   "car": 16,
+   "cards": 1,
+   "play_h": 0,
+   "name": "LoLaTiOn",
+   "bio": "",
+   "car_img": "a7a1f6b6b155e87bdeb31d2f47775f4f",
+   "discord": "",
+   "xp": 1388,
+   "at": 1796240628
+  },
+  "765a4ee3baf84bfd": {
+   "pic": 1,
+   "car": 29,
+   "cards": 0,
+   "play_h": 0,
+   "name": "MiraikoVT",
+   "bio": "",
+   "car_img": "cd29350296d1a7d636748b3363d1a432",
+   "discord": "",
+   "xp": 0,
+   "at": 1796248692
   }
  },
  "bans": {},
@@ -2394,6 +2455,35 @@
      "car_from_model": 1
     }
    }
+  },
+  "d-2026-12-02": {
+   "kind": "daily",
+   "course": "myougi",
+   "dir": 1,
+   "cond": "day",
+   "board": "myougi-1",
+   "start": 1796169600,
+   "end": 1796256000,
+   "entries": {
+    "97d81cce5feec2e7": {
+     "name": "LoLaTiOn",
+     "time_ms": 185466,
+     "car": 0,
+     "date": "2026-12-02",
+     "msg": "1577771038501245101",
+     "ghost": "ghosts/ch/d-2026-12-02/97d81cce5feec2e7.idg",
+     "car_from_model": 1
+    },
+    "62673c9b4efc2bc9": {
+     "name": "Mendino",
+     "time_ms": 192200,
+     "car": 0,
+     "date": "2026-12-02",
+     "msg": "1577827568323797144",
+     "ghost": "ghosts/ch/d-2026-12-02/62673c9b4efc2bc9.idg",
+     "car_from_model": 1
+    }
+   }
   }
  },
  "ch_skins": {
@@ -2426,6 +2516,7 @@
   "d-2026-11-30": "champion",
   "w-2026-W49": "sunburst",
   "d-2026-12-01": "champion",
-  "d-2026-12-02": "champion"
+  "d-2026-12-02": "champion",
+  "d-2026-12-03": "champion"
  }
 }
