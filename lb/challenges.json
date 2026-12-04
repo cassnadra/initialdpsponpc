@@ -1,16 +1,16 @@
 {
- "now": 1796318821,
+ "now": 1796375627,
  "current": [
   {
-   "id": "d-2026-12-03",
+   "id": "d-2026-12-04",
    "kind": "daily",
-   "label": "Shomaru downhill, night",
-   "board": "syoumaru-0",
-   "cond": "night",
-   "course": "syoumaru",
-   "dir": 0,
-   "start": 1796256000,
-   "end": 1796342400,
+   "label": "Usui (reverse), wet",
+   "board": "usui-1-wet",
+   "cond": "wet",
+   "course": "usui",
+   "dir": 1,
+   "start": 1796342400,
+   "end": 1796428800,
    "skin": "champion",
    "skin_name": "Champion",
    "drivers": 0,
@@ -46,42 +46,19 @@
  ],
  "recent": [
   {
-   "id": "d-2026-12-02",
+   "id": "d-2026-12-03",
    "kind": "daily",
-   "label": "Myogi (reverse), day",
-   "board": "myougi-1",
-   "cond": "day",
-   "course": "myougi",
-   "dir": 1,
-   "start": 1796169600,
-   "end": 1796256000,
+   "label": "Shomaru downhill, night",
+   "board": "syoumaru-0",
+   "cond": "night",
+   "course": "syoumaru",
+   "dir": 0,
+   "start": 1796256000,
+   "end": 1796342400,
    "skin": "champion",
    "skin_name": "Champion",
-   "drivers": 2,
-   "entries": [
-    {
-     "rank": 1,
-     "pid": "97d81cce5feec2e7",
-     "shown": "LoLaTiOn #97d8",
-     "steam": "",
-     "name": "LoLaTiOn",
-     "time_ms": 185466,
-     "car": 0,
-     "date": "2026-12-02",
-     "ghost": "ghosts/ch/d-2026-12-02/97d81cce5feec2e7.idg"
-    },
-    {
-     "rank": 2,
-     "pid": "62673c9b4efc2bc9",
-     "shown": "Mendino #6267",
-     "steam": "",
-     "name": "Mendino",
-     "time_ms": 192200,
-     "car": 0,
-     "date": "2026-12-02",
-     "ghost": "ghosts/ch/d-2026-12-02/62673c9b4efc2bc9.idg"
-    }
-   ]
+   "drivers": 0,
+   "entries": []
   },
   {
    "id": "w-2026-W48",

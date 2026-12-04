@@ -59,15 +59,16 @@ E	23	Jonas Savimbi	188133	27	e0fc86715d74f22f	ghosts/myougi-0/e0fc86715d74f22f.i
 E	24	BusterWolf	188333	0	0bbe2ad8c59307dd	ghosts/myougi-0/0bbe2ad8c59307dd.idg	2026-11-02		
 E	25	Mento	189100	8	529517e62d548ca6	ghosts/myougi-0/529517e62d548ca6.idg	2026-12-02		
 E	26	Mainha	189700	0	ec39ad52dee6b67e	ghosts/myougi-0/ec39ad52dee6b67e.idg	2026-11-02		
-E	27	ADZ	190633	34	dd0ff6704e4ed00e	ghosts/myougi-0/dd0ff6704e4ed00e.idg	2026-11-05		
-E	28	SupaChill	191566	0	23a1d569341162c9	ghosts/myougi-0/23a1d569341162c9.idg	2026-11-14		
-E	29	Vulveeta	191766	0	f270b90d4fd3f4b3	ghosts/myougi-0/f270b90d4fd3f4b3.idg	2026-12-02		
-E	30	BL4ck0uT _YuGi	192100	0	d11124014e323aa6	ghosts/myougi-0/d11124014e323aa6.idg	2026-10-31		
-E	31	XShadowVileX	192433	0	55f9aa565f92c636	ghosts/myougi-0/55f9aa565f92c636.idg	2026-10-28		
-E	32	red	193133	21	7876c31e772509fa	ghosts/myougi-0/7876c31e772509fa.idg	2026-10-31		
-E	33	sons of flowers	193333	0	d12b5b8cd5ac2eef	ghosts/myougi-0/d12b5b8cd5ac2eef.idg	2026-11-12		
-E	34	Awarer	193866	0	39d5ce16112c1a3b	ghosts/myougi-0/39d5ce16112c1a3b.idg	2026-11-19		
-E	35	LoLaTiOn	199233	0	97d81cce5feec2e7	ghosts/myougi-0/97d81cce5feec2e7.idg	2026-12-02		
+E	27	Swag_l1mitless	190500	0	593a3d58166531d0	ghosts/myougi-0/593a3d58166531d0.idg	2026-12-04		
+E	28	ADZ	190633	34	dd0ff6704e4ed00e	ghosts/myougi-0/dd0ff6704e4ed00e.idg	2026-11-05		
+E	29	SupaChill	191566	0	23a1d569341162c9	ghosts/myougi-0/23a1d569341162c9.idg	2026-11-14		
+E	30	Vulveeta	191766	0	f270b90d4fd3f4b3	ghosts/myougi-0/f270b90d4fd3f4b3.idg	2026-12-02		
+E	31	BL4ck0uT _YuGi	192100	0	d11124014e323aa6	ghosts/myougi-0/d11124014e323aa6.idg	2026-10-31		
+E	32	XShadowVileX	192433	0	55f9aa565f92c636	ghosts/myougi-0/55f9aa565f92c636.idg	2026-10-28		
+E	33	red	193133	21	7876c31e772509fa	ghosts/myougi-0/7876c31e772509fa.idg	2026-10-31		
+E	34	sons of flowers	193333	0	d12b5b8cd5ac2eef	ghosts/myougi-0/d12b5b8cd5ac2eef.idg	2026-11-12		
+E	35	Awarer	193866	0	39d5ce16112c1a3b	ghosts/myougi-0/39d5ce16112c1a3b.idg	2026-11-19		
+E	36	LoLaTiOn	199233	0	97d81cce5feec2e7	ghosts/myougi-0/97d81cce5feec2e7.idg	2026-12-02		
 B	myougi-0-wet	myougi	Myougi (wet)
 E	1	VVarcolac	185866	0	8bdc45452680df48	ghosts/myougi-0-wet/8bdc45452680df48.idg	2026-11-12		
 B	myougi-1	myougi	Myougi (reverse)
@@ -141,6 +142,7 @@ P	5168fd241b77a365	1	23	0	3600	BLACKLIST		7212209e494e14c82c35bfad09b1334b				38
 P	52143161d65181cd	1	0	0	0	+Rockman+						0	32ab853251171cc5ac5cd2033cd4b5a64fbfefdc31ec971f66b32017fdc045bdd442edee83bd897c69f2baabae0b87043962f551667b3d80f42389a3bd0fc781
 P	529517e62d548ca6	1	8	1	0	Mento		52e33fddb14cbadaa06b69fd2d9abcd2				539	2b8bdd383096491f95111be4051551f223d55c313b53afb56540f0caf23e6c2ecf9358cf45886f993580dd3c5434cf34b27454089386cc59920e67105a572b0b
 P	55f9aa565f92c636	1	-1	0	0	XShadowVileX						0	88de12678361e9945ce7cc65b2548aae123e5dbb8586cbfef1938e18c3e8bbb20f5a8e31f1e5401569facf5b4cf83212aa62dd67ab23105a62eb23401a7a1306
+P	593a3d58166531d0	1	0	0	0	Swag_l1mitless		fd60f62d3da39489c8d193999e1e1b9e				2628	a4e6d6cd2d3544b96bb4ac903b0b8f2e7c9743debe36d7cf9ff48f2e40c15cb35ac02eda33b20449416ba219cfb2c40dbd462bcd482794539cccfa4bd7ba4133
 P	5e26d14fd9e0bd2c	1	8	0	0	BigCheeseSniffa		668f27a9b2cbf78923ef6bb6c273f9c3				0	00e4dd10184c24dfe6b72e53d9e3ea09e3d30c23c267670470aac94405d282485039c72ad4dfbff8aea113d3c1e26726b0448de4d605a5c9694bd363eef5f886
 P	5fa3dcfbafb837ec	1	-1	0	0	xcb wf						0	9def07936b9071a1136b2ecb66aaa3a6f189a56e08493993f79dff5442c026db5caf1459e56a8265fc8fdbd31c50fb3a7f61f5434d388130d9489f6101028a2b
 P	62673c9b4efc2bc9	1	0	1	0	Mendino		c7b961fee5c7b30e3df72e420d9175ca				2389	1b8f437c48219b59ead862a389e1320f5e3cb142c50f1e23e77a0fe256fec048de216edd685a8d6a4dac8fde4caf472118277335797659946084cbc153447f61
@@ -177,12 +179,10 @@ P	fb6457d17ea6e509	1	-1	7	10800	SeAshe						0	fb9e0344890be0b118f913577c1419c999
 P	fe5cdccfe44c1bac	1	-1	0	0	pysinixx						0	23fac3c22a7cec86e8b030fa1f54d0c8b1e97a24d59a5f88c061697d37220824b914fd230c25c5e5ffb36be9ab06579c0757b0c152bb0e07e7574424f1876a09
 P	ff5e1d4ab8212396	1	-1	0	0	fvx						0	8e84e3805516f98db8d2c884954f0bfd5cce1a78dc40e090963beced451bf5330c2bdf9a77a411daf58d4293d5ca62ec7adbc31aac9e5b3893ca05c20986f96b
 P	ffbe4156772f9fc4	1	0	0	0	Nüch		d235d9a817f6808d9e4ee4c6884d101c				0	c6601acf302f6a28dab2f91e6ee2c005bb6035a1dcaab0c1e91f452c96ae6083e802310ca6d27916d0d34670053ef96f42e14579bcaf9c7e90c1255cd8513b4d
-C	d-2026-12-03	daily	Shomaru downhill, night	syoumaru-0	night	6	0	1796256000	1796342400	on	0	champion	Champion
+C	d-2026-12-04	daily	Usui (reverse), wet	usui-1-wet	wet	1	1	1796342400	1796428800	on	0	champion	Champion
 C	w-2026-W49	weekly	Akina uphill, day	akina-1	day	3	1	1795996800	1796601600	on	1	sunburst	Sunburst
 R	1	Mendino	235566	0	62673c9b4efc2bc9	ghosts/ch/w-2026-W49/62673c9b4efc2bc9.idg	2026-12-02		
-C	d-2026-12-02	daily	Myogi (reverse), day	myougi-1	day	0	1	1796169600	1796256000	over	2	champion	Champion
-R	1	LoLaTiOn	185466	0	97d81cce5feec2e7	ghosts/ch/d-2026-12-02/97d81cce5feec2e7.idg	2026-12-02		
-R	2	Mendino	192200	0	62673c9b4efc2bc9	ghosts/ch/d-2026-12-02/62673c9b4efc2bc9.idg	2026-12-02		
+C	d-2026-12-03	daily	Shomaru downhill, night	syoumaru-0	night	6	0	1796256000	1796342400	over	0	champion	Champion
 C	w-2026-W48	weekly	Shomaru uphill, day	syoumaru-1	day	6	1	1795392000	1795996800	over	0	sunburst	Sunburst
 K	checker	streak	Tilted checker
 K	camo_digital	streak	Digital camo
@@ -270,8 +270,8 @@ K	lightning_spear	level	Lightning Spear	40	1
 K	offset_stripe	level	Offset Racing Stripe	41	0
 K	number_band_vinyl	level	Number & Side Band	42	0
 K	velocity_stripes	level	Velocity Stripes	43	0
-U	62673c9b4efc2bc9	flames	1	1	1	0	0
+U	62673c9b4efc2bc9	flames	0	1	1	0	0
 U	8e25cd5465651786	champion	0	1	0	1	0
-U	97d81cce5feec2e7	champion	1	1	0	1	0
+U	97d81cce5feec2e7	champion	0	1	0	1	0
 U	f341e22f0a0d3a93	flames	0	0	1	0	0
 U	steam:76561198289153961	flames,honeycomb,champion,sunburst	0	4	2	4	2
