@@ -781,6 +781,19 @@
    },
    {
     "rank": 32,
+    "pid": "791316600f07f5a9",
+    "shown": "Axe #7913",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Axe",
+    "time_ms": 192333,
+    "car": 2,
+    "game": "jp",
+    "date": "2026-12-06",
+    "ghost": "ghosts/myougi-0/791316600f07f5a9.idg"
+   },
+   {
+    "rank": 33,
     "pid": "55f9aa565f92c636",
     "shown": "XShadowVileX #55f9",
     "steam": "",
@@ -793,7 +806,7 @@
     "ghost": "ghosts/myougi-0/55f9aa565f92c636.idg"
    },
    {
-    "rank": 33,
+    "rank": 34,
     "pid": "7876c31e772509fa",
     "shown": "red #7876",
     "steam": "",
@@ -806,7 +819,7 @@
     "ghost": "ghosts/myougi-0/7876c31e772509fa.idg"
    },
    {
-    "rank": 34,
+    "rank": 35,
     "pid": "d12b5b8cd5ac2eef",
     "shown": "sons of flowers #d12b",
     "steam": "",
@@ -819,7 +832,7 @@
     "ghost": "ghosts/myougi-0/d12b5b8cd5ac2eef.idg"
    },
    {
-    "rank": 35,
+    "rank": 36,
     "pid": "39d5ce16112c1a3b",
     "shown": "Awarer #39d5",
     "steam": "",
@@ -832,7 +845,7 @@
     "ghost": "ghosts/myougi-0/39d5ce16112c1a3b.idg"
    },
    {
-    "rank": 36,
+    "rank": 37,
     "pid": "97d81cce5feec2e7",
     "shown": "LoLaTiOn #97d8",
     "steam": "",
@@ -845,7 +858,7 @@
     "ghost": "ghosts/myougi-0/97d81cce5feec2e7.idg"
    },
    {
-    "rank": 37,
+    "rank": 38,
     "pid": "7ebdce6451cadddd",
     "shown": "Seeg #7ebd",
     "steam": "",
@@ -1092,6 +1105,19 @@
    },
    {
     "rank": 17,
+    "pid": "593a3d58166531d0",
+    "shown": "Swag_l1mitless #593a",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Swag_l1mitless",
+    "time_ms": 191400,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-06",
+    "ghost": "ghosts/myougi-1/593a3d58166531d0.idg"
+   },
+   {
+    "rank": 18,
     "pid": "4426c121d62b8f7f",
     "shown": ">.< Fuz #4426",
     "steam": "",
@@ -1104,7 +1130,7 @@
     "ghost": "ghosts/myougi-1/4426c121d62b8f7f.idg"
    },
    {
-    "rank": 18,
+    "rank": 19,
     "pid": "62673c9b4efc2bc9",
     "shown": "Mendino #6267",
     "steam": "",
@@ -1117,7 +1143,7 @@
     "ghost": "ghosts/myougi-1/62673c9b4efc2bc9.idg"
    },
    {
-    "rank": 19,
+    "rank": 20,
     "pid": "23a1d569341162c9",
     "shown": "SupaChill #23a1",
     "steam": "",
@@ -1130,7 +1156,7 @@
     "ghost": "ghosts/myougi-1/23a1d569341162c9.idg"
    },
    {
-    "rank": 20,
+    "rank": 21,
     "pid": "1a734c3b3debfca8",
     "shown": "driver #1a73",
     "steam": "",
