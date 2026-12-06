@@ -1,5 +1,5 @@
 {
- "last_id": "1578212915054518405",
+ "last_id": "1579039498149306458",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -212,7 +212,6 @@
     -1.7999999523162842
    ],
    "lens": [
-    9632.6,
     9755.1,
     9751.5,
     9774.8,
@@ -261,7 +260,8 @@
     9830.3,
     9790.2,
     9749.7,
-    9754.8
+    9754.8,
+    9713.1
    ],
    "entries": {
     "b46085569295d65f": {
@@ -622,6 +622,16 @@
      "date": "2026-12-04",
      "msg": "1578212915054518405",
      "ghost": "ghosts/myougi-0/593a3d58166531d0.idg",
+     "car_from_model": 1
+    },
+    "7ebdce6451cadddd": {
+     "name": "Seeg",
+     "time_ms": 202833,
+     "car": 22,
+     "game": "jp",
+     "date": "2026-12-06",
+     "msg": "1578992763452792956",
+     "ghost": "ghosts/myougi-0/7ebdce6451cadddd.idg",
      "car_from_model": 1
     }
    }
@@ -1456,7 +1466,9 @@
   "529517e62d548ca6": "2b8bdd383096491f95111be4051551f223d55c313b53afb56540f0caf23e6c2ecf9358cf45886f993580dd3c5434cf34b27454089386cc59920e67105a572b0b",
   "97d81cce5feec2e7": "a2ab7cdbb225b36116819025fec89cdde027a0ad6e3ac6fe396ad9d6739e9837832cc1673b0c251c42cbee157b42acc9a13da43eac5ddee9835da9f12aa25029",
   "765a4ee3baf84bfd": "092d2ad8e2f392b3c5c2bbfe35d82a572c94e2689bfb7b20531ec54c987d9eed1b59a9bea5704f87bd586d7aadaaff4ed8a889e8a07c7c6060b9470c26438f2e",
-  "593a3d58166531d0": "a4e6d6cd2d3544b96bb4ac903b0b8f2e7c9743debe36d7cf9ff48f2e40c15cb35ac02eda33b20449416ba219cfb2c40dbd462bcd482794539cccfa4bd7ba4133"
+  "593a3d58166531d0": "a4e6d6cd2d3544b96bb4ac903b0b8f2e7c9743debe36d7cf9ff48f2e40c15cb35ac02eda33b20449416ba219cfb2c40dbd462bcd482794539cccfa4bd7ba4133",
+  "7ebdce6451cadddd": "c44c7954e9ab01f61efe5133255b8c3c7e401b159f00e6bba8913c238410e8763b60d85d5385019709c244cc0b2968e41e610719dd51741e46cde08c9efd5440",
+  "fac8964625250b83": "0894eb6b2fd746dd6fa0ec0fca16a5ea3c03dce1d7116dad285ccf70ae84ee8f83af1f0293561cf89f10bedaf74a59263328d2f3db5386d1d02046cd472d2075"
  },
  "names": {
   "b46085569295d65f": [
@@ -1605,6 +1617,9 @@
   ],
   "593a3d58166531d0": [
    "Swag_l1mitless"
+  ],
+  "7ebdce6451cadddd": [
+   "Seeg"
   ]
  },
  "steam": {
@@ -2303,6 +2318,30 @@
    "discord": "",
    "xp": 2628,
    "at": 1796345678
+  },
+  "7ebdce6451cadddd": {
+   "pic": 1,
+   "car": 22,
+   "cards": 0,
+   "play_h": 0,
+   "name": "Seeg",
+   "bio": "",
+   "car_img": "87a4fb37be44910fde85f6d01207d774",
+   "discord": "",
+   "xp": 0,
+   "at": 1796531325
+  },
+  "fac8964625250b83": {
+   "pic": 1,
+   "car": 0,
+   "cards": 0,
+   "play_h": 0,
+   "name": "Dagos",
+   "bio": "",
+   "car_img": "a4a1b5eea8aaf19e3a4e7bf9c2fd7dcd",
+   "discord": "",
+   "xp": 0,
+   "at": 1796542753
   }
  },
  "bans": {},

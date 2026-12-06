@@ -843,6 +843,19 @@
     "game": "jp",
     "date": "2026-12-02",
     "ghost": "ghosts/myougi-0/97d81cce5feec2e7.idg"
+   },
+   {
+    "rank": 37,
+    "pid": "7ebdce6451cadddd",
+    "shown": "Seeg #7ebd",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Seeg",
+    "time_ms": 202833,
+    "car": 22,
+    "game": "jp",
+    "date": "2026-12-06",
+    "ghost": "ghosts/myougi-0/7ebdce6451cadddd.idg"
    }
   ]
  },
