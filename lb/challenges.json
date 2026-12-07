@@ -1,6 +1,38 @@
 {
- "now": 1796590735,
+ "now": 1796609640,
  "current": [
+  {
+   "id": "d-2026-12-07",
+   "kind": "daily",
+   "label": "Myogi, night",
+   "board": "myougi-0",
+   "cond": "night",
+   "course": "myougi",
+   "dir": 0,
+   "start": 1796601600,
+   "end": 1796688000,
+   "skin": "champion",
+   "skin_name": "Champion",
+   "drivers": 0,
+   "entries": []
+  },
+  {
+   "id": "w-2026-W50",
+   "kind": "weekly",
+   "label": "Irohazaka downhill, night",
+   "board": "iroha-0",
+   "cond": "night",
+   "course": "iroha",
+   "dir": 0,
+   "start": 1796601600,
+   "end": 1797206400,
+   "skin": "sunburst",
+   "skin_name": "Sunburst",
+   "drivers": 0,
+   "entries": []
+  }
+ ],
+ "recent": [
   {
    "id": "d-2026-12-06",
    "kind": "daily",
@@ -44,39 +76,26 @@
    ]
   }
  ],
- "recent": [
-  {
-   "id": "d-2026-12-05",
-   "kind": "daily",
-   "label": "Shomaru uphill, day",
-   "board": "syoumaru-1",
-   "cond": "day",
-   "course": "syoumaru",
-   "dir": 1,
-   "start": 1796428800,
-   "end": 1796515200,
-   "skin": "champion",
-   "skin_name": "Champion",
-   "drivers": 0,
-   "entries": []
-  },
-  {
-   "id": "w-2026-W48",
-   "kind": "weekly",
-   "label": "Shomaru uphill, day",
-   "board": "syoumaru-1",
-   "cond": "day",
-   "course": "syoumaru",
-   "dir": 1,
-   "start": 1795392000,
-   "end": 1795996800,
-   "skin": "sunburst",
-   "skin_name": "Sunburst",
-   "drivers": 0,
-   "entries": []
-  }
- ],
  "past": [
+  {
+   "id": "w-2026-W49",
+   "kind": "weekly",
+   "label": "Akina uphill, day",
+   "board": "akina-1",
+   "start": 1795996800,
+   "end": 1796601600,
+   "drivers": 1,
+   "podium": [
+    {
+     "rank": 1,
+     "pid": "62673c9b4efc2bc9",
+     "shown": "Mendino #6267",
+     "name": "Mendino",
+     "time_ms": 235566,
+     "car": 0
+    }
+   ]
+  },
   {
    "id": "d-2026-12-02",
    "kind": "daily",

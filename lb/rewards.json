@@ -24,13 +24,14 @@
  },
  "62673c9b4efc2bc9": {
   "skins": [
-   "flames"
+   "flames",
+   "sunburst"
   ],
   "streak": 0,
   "dailies": 1,
   "weeklies": 1,
   "daily_wins": 0,
-  "weekly_wins": 0
+  "weekly_wins": 1
  },
  "97d81cce5feec2e7": {
   "skins": [
