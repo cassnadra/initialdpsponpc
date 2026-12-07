@@ -1,5 +1,5 @@
 {
- "now": 1796609640,
+ "now": 1796643228,
  "current": [
   {
    "id": "d-2026-12-07",
@@ -13,8 +13,20 @@
    "end": 1796688000,
    "skin": "champion",
    "skin_name": "Champion",
-   "drivers": 0,
-   "entries": []
+   "drivers": 1,
+   "entries": [
+    {
+     "rank": 1,
+     "pid": "7a44446bb44013b5",
+     "shown": "TEKKNO TRAIN #7a44",
+     "steam": "",
+     "name": "TEKKNO TRAIN",
+     "time_ms": 181966,
+     "car": 8,
+     "date": "2026-12-07",
+     "ghost": "ghosts/ch/d-2026-12-07/7a44446bb44013b5.idg"
+    }
+   ]
   },
   {
    "id": "w-2026-W50",

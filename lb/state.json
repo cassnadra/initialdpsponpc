@@ -1,5 +1,5 @@
 {
- "last_id": "1579213605919002664",
+ "last_id": "1579444822874259456",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -17,7 +17,8 @@
     5782.0,
     5762.5,
     5720.3,
-    5675.2
+    5675.2,
+    5822.2
    ],
    "entries": {
     "b46085569295d65f": {
@@ -69,6 +70,16 @@
      "msg": "1575025004809166908",
      "ghost": "ghosts/akagi-0/d8e9402c172d126a.idg",
      "car_from_model": 1
+    },
+    "7a44446bb44013b5": {
+     "name": "TEKKNO TRAIN",
+     "time_ms": 182100,
+     "car": 23,
+     "game": "jp",
+     "date": "2026-12-07",
+     "msg": "1579444822874259456",
+     "ghost": "ghosts/akagi-0/7a44446bb44013b5.idg",
+     "car_from_model": 1
     }
    }
   },
@@ -98,7 +109,8 @@
     8513.5,
     8500.8,
     8488.4,
-    8460.3
+    8460.3,
+    8510.8
    ],
    "entries": {
     "2ff94d72b41c145f": {
@@ -200,6 +212,16 @@
      "msg": "1572938292909834385",
      "ghost": "ghosts/usui-0/de3075b68c60a06b.idg",
      "car_from_model": 1
+    },
+    "7a44446bb44013b5": {
+     "name": "TEKKNO TRAIN",
+     "time_ms": 201500,
+     "car": 8,
+     "game": "jp",
+     "date": "2026-12-07",
+     "msg": "1579440679032201278",
+     "ghost": "ghosts/usui-0/7a44446bb44013b5.idg",
+     "car_from_model": 1
     }
    }
   },
@@ -212,8 +234,6 @@
     -1.7999999523162842
    ],
    "lens": [
-    9751.5,
-    9774.8,
     9776.8,
     9741.3,
     9665.7,
@@ -261,7 +281,9 @@
     9749.7,
     9754.8,
     9713.1,
-    9757.6
+    9757.6,
+    9805.1,
+    9783.8
    ],
    "entries": {
     "b46085569295d65f": {
@@ -643,6 +665,16 @@
      "msg": "1579196358152421407",
      "ghost": "ghosts/myougi-0/791316600f07f5a9.idg",
      "car_from_model": 1
+    },
+    "7a44446bb44013b5": {
+     "name": "TEKKNO TRAIN",
+     "time_ms": 181966,
+     "car": 8,
+     "game": "jp",
+     "date": "2026-12-07",
+     "msg": "1579439568724295732",
+     "ghost": "ghosts/myougi-0/7a44446bb44013b5.idg",
+     "car_from_model": 1
     }
    }
   },
@@ -723,7 +755,8 @@
     9754.1,
     9765.3,
     9708.1,
-    9803.6
+    9803.6,
+    9807.2
    ],
    "entries": {
     "b46085569295d65f": {
@@ -934,6 +967,16 @@
      "date": "2026-12-06",
      "msg": "1579213605919002664",
      "ghost": "ghosts/myougi-1/593a3d58166531d0.idg",
+     "car_from_model": 1
+    },
+    "7a44446bb44013b5": {
+     "name": "TEKKNO TRAIN",
+     "time_ms": 182033,
+     "car": 8,
+     "game": "jp",
+     "date": "2026-12-07",
+     "msg": "1579438624569823374",
+     "ghost": "ghosts/myougi-1/7a44446bb44013b5.idg",
      "car_from_model": 1
     }
    }
@@ -1490,7 +1533,8 @@
   "593a3d58166531d0": "a4e6d6cd2d3544b96bb4ac903b0b8f2e7c9743debe36d7cf9ff48f2e40c15cb35ac02eda33b20449416ba219cfb2c40dbd462bcd482794539cccfa4bd7ba4133",
   "7ebdce6451cadddd": "c44c7954e9ab01f61efe5133255b8c3c7e401b159f00e6bba8913c238410e8763b60d85d5385019709c244cc0b2968e41e610719dd51741e46cde08c9efd5440",
   "fac8964625250b83": "0894eb6b2fd746dd6fa0ec0fca16a5ea3c03dce1d7116dad285ccf70ae84ee8f83af1f0293561cf89f10bedaf74a59263328d2f3db5386d1d02046cd472d2075",
-  "791316600f07f5a9": "3920c301d3854c1d0fbeab9d1d0101a0dab95d410002c2b85cdced422d252cd395fb572f3f8d21a2c690bbf7ba085e0123640b50732dd0899070a3504c5e8283"
+  "791316600f07f5a9": "3920c301d3854c1d0fbeab9d1d0101a0dab95d410002c2b85cdced422d252cd395fb572f3f8d21a2c690bbf7ba085e0123640b50732dd0899070a3504c5e8283",
+  "7a44446bb44013b5": "5c00c3194d192cd259c60ed8dd7bd375bdf7953c4352cb7d92b5c6125331928f97d524b989951aa80d40903bc683489a30284ef403e4f5d651c09334fb89f9c3"
  },
  "names": {
   "b46085569295d65f": [
@@ -1645,6 +1689,9 @@
   ],
   "791316600f07f5a9": [
    "Axe"
+  ],
+  "7a44446bb44013b5": [
+   "TEKKNO TRAIN"
   ]
  },
  "steam": {
@@ -2379,6 +2426,18 @@
    "discord": "",
    "xp": 0,
    "at": 1796579951
+  },
+  "7a44446bb44013b5": {
+   "pic": 1,
+   "car": 23,
+   "cards": 5,
+   "play_h": 0,
+   "name": "\u266cTEKKNO TRAIN\u266c",
+   "bio": "",
+   "car_img": "90937ca715f96eab298bf5baaedf1ed8",
+   "discord": "",
+   "xp": 2935,
+   "at": 1796639190
   }
  },
  "bans": {},
@@ -2584,6 +2643,26 @@
      "date": "2026-12-02",
      "msg": "1577827568323797144",
      "ghost": "ghosts/ch/d-2026-12-02/62673c9b4efc2bc9.idg",
+     "car_from_model": 1
+    }
+   }
+  },
+  "d-2026-12-07": {
+   "kind": "daily",
+   "course": "myougi",
+   "dir": 0,
+   "cond": "night",
+   "board": "myougi-0",
+   "start": 1796601600,
+   "end": 1796688000,
+   "entries": {
+    "7a44446bb44013b5": {
+     "name": "TEKKNO TRAIN",
+     "time_ms": 181966,
+     "car": 8,
+     "date": "2026-12-07",
+     "msg": "1579439568724295732",
+     "ghost": "ghosts/ch/d-2026-12-07/7a44446bb44013b5.idg",
      "car_from_model": 1
     }
    }
