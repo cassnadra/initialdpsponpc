@@ -1,6 +1,38 @@
 {
- "now": 1796643228,
+ "now": 1796690663,
  "current": [
+  {
+   "id": "d-2026-12-08",
+   "kind": "daily",
+   "label": "Tsuchisaka uphill, day",
+   "board": "tuchisaka-1",
+   "cond": "day",
+   "course": "tuchisaka",
+   "dir": 1,
+   "start": 1796688000,
+   "end": 1796774400,
+   "skin": "champion",
+   "skin_name": "Champion",
+   "drivers": 0,
+   "entries": []
+  },
+  {
+   "id": "w-2026-W50",
+   "kind": "weekly",
+   "label": "Irohazaka downhill, night",
+   "board": "iroha-0",
+   "cond": "night",
+   "course": "iroha",
+   "dir": 0,
+   "start": 1796601600,
+   "end": 1797206400,
+   "skin": "sunburst",
+   "skin_name": "Sunburst",
+   "drivers": 0,
+   "entries": []
+  }
+ ],
+ "recent": [
   {
    "id": "d-2026-12-07",
    "kind": "daily",
@@ -27,38 +59,6 @@
      "ghost": "ghosts/ch/d-2026-12-07/7a44446bb44013b5.idg"
     }
    ]
-  },
-  {
-   "id": "w-2026-W50",
-   "kind": "weekly",
-   "label": "Irohazaka downhill, night",
-   "board": "iroha-0",
-   "cond": "night",
-   "course": "iroha",
-   "dir": 0,
-   "start": 1796601600,
-   "end": 1797206400,
-   "skin": "sunburst",
-   "skin_name": "Sunburst",
-   "drivers": 0,
-   "entries": []
-  }
- ],
- "recent": [
-  {
-   "id": "d-2026-12-06",
-   "kind": "daily",
-   "label": "Happogahara uphill, wet",
-   "board": "happou-1-wet",
-   "cond": "wet",
-   "course": "happou",
-   "dir": 1,
-   "start": 1796515200,
-   "end": 1796601600,
-   "skin": "champion",
-   "skin_name": "Champion",
-   "drivers": 0,
-   "entries": []
   },
   {
    "id": "w-2026-W49",
@@ -89,6 +89,25 @@
   }
  ],
  "past": [
+  {
+   "id": "d-2026-12-07",
+   "kind": "daily",
+   "label": "Myogi, night",
+   "board": "myougi-0",
+   "start": 1796601600,
+   "end": 1796688000,
+   "drivers": 1,
+   "podium": [
+    {
+     "rank": 1,
+     "pid": "7a44446bb44013b5",
+     "shown": "TEKKNO TRAIN #7a44",
+     "name": "TEKKNO TRAIN",
+     "time_ms": 181966,
+     "car": 8
+    }
+   ]
+  },
   {
    "id": "w-2026-W49",
    "kind": "weekly",

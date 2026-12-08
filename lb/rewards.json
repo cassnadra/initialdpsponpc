@@ -44,11 +44,13 @@
   "weekly_wins": 0
  },
  "7a44446bb44013b5": {
-  "skins": [],
+  "skins": [
+   "champion"
+  ],
   "streak": 1,
   "dailies": 1,
   "weeklies": 0,
-  "daily_wins": 0,
+  "daily_wins": 1,
   "weekly_wins": 0
  },
  "f341e22f0a0d3a93": {
