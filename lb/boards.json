@@ -44,6 +44,19 @@
    },
    {
     "rank": 4,
+    "pid": "f6174508f8e930fe",
+    "shown": "SharkieRH #f617",
+    "steam": "",
+    "steam_verified": false,
+    "name": "SharkieRH",
+    "time_ms": 162333,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-10",
+    "ghost": "ghosts/akagi-0/f6174508f8e930fe.idg"
+   },
+   {
+    "rank": 5,
     "pid": "ea03af8d21d8415e",
     "shown": "Alex.Kirch (Steam)",
     "steam": "76561198064983234",
@@ -56,7 +69,20 @@
     "ghost": "ghosts/akagi-0/ea03af8d21d8415e.idg"
    },
    {
-    "rank": 5,
+    "rank": 6,
+    "pid": "d0ffaad42b97f5ba",
+    "shown": "Inny74 #d0ff",
+    "steam": "",
+    "steam_verified": false,
+    "name": "Inny74",
+    "time_ms": 173533,
+    "car": 4,
+    "game": "en",
+    "date": "2026-12-10",
+    "ghost": "ghosts/akagi-0/d0ffaad42b97f5ba.idg"
+   },
+   {
+    "rank": 7,
     "pid": "d8e9402c172d126a",
     "shown": "Lone #d8e9",
     "steam": "",
@@ -69,7 +95,7 @@
     "ghost": "ghosts/akagi-0/d8e9402c172d126a.idg"
    },
    {
-    "rank": 6,
+    "rank": 8,
     "pid": "7a44446bb44013b5",
     "shown": "TEKKNO TRAIN #7a44",
     "steam": "",
@@ -280,6 +306,19 @@
     "game": "en",
     "date": "2026-11-17",
     "ghost": "ghosts/akina-0/de3075b68c60a06b.idg"
+   },
+   {
+    "rank": 4,
+    "pid": "f6174508f8e930fe",
+    "shown": "SharkieRH #f617",
+    "steam": "",
+    "steam_verified": false,
+    "name": "SharkieRH",
+    "time_ms": 211466,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-10",
+    "ghost": "ghosts/akina-0/f6174508f8e930fe.idg"
    }
   ]
  },

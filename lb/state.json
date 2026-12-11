@@ -1,5 +1,5 @@
 {
- "last_id": "1579444822874259456",
+ "last_id": "1580645156690858194",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -18,7 +18,9 @@
     5762.5,
     5720.3,
     5675.2,
-    5822.2
+    5822.2,
+    5845.3,
+    5748.7
    ],
    "entries": {
     "b46085569295d65f": {
@@ -79,6 +81,26 @@
      "date": "2026-12-07",
      "msg": "1579444822874259456",
      "ghost": "ghosts/akagi-0/7a44446bb44013b5.idg",
+     "car_from_model": 1
+    },
+    "d0ffaad42b97f5ba": {
+     "name": "Inny74",
+     "time_ms": 173533,
+     "car": 4,
+     "game": "en",
+     "date": "2026-12-10",
+     "msg": "1580556219658281022",
+     "ghost": "ghosts/akagi-0/d0ffaad42b97f5ba.idg",
+     "car_from_model": 1
+    },
+    "f6174508f8e930fe": {
+     "name": "SharkieRH",
+     "time_ms": 162333,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-10",
+     "msg": "1580645156690858194",
+     "ghost": "ghosts/akagi-0/f6174508f8e930fe.idg",
      "car_from_model": 1
     }
    }
@@ -690,7 +712,8 @@
     7631.0,
     7577.0,
     7553.7,
-    7542.0
+    7542.0,
+    7518.7
    ],
    "entries": {
     "b46085569295d65f": {
@@ -721,6 +744,16 @@
      "date": "2026-11-17",
      "msg": "1572301584178618399",
      "ghost": "ghosts/akina-0/de3075b68c60a06b.idg",
+     "car_from_model": 1
+    },
+    "f6174508f8e930fe": {
+     "name": "SharkieRH",
+     "time_ms": 211466,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-10",
+     "msg": "1580548306055200842",
+     "ghost": "ghosts/akina-0/f6174508f8e930fe.idg",
      "car_from_model": 1
     }
    }
@@ -1534,7 +1567,9 @@
   "7ebdce6451cadddd": "c44c7954e9ab01f61efe5133255b8c3c7e401b159f00e6bba8913c238410e8763b60d85d5385019709c244cc0b2968e41e610719dd51741e46cde08c9efd5440",
   "fac8964625250b83": "0894eb6b2fd746dd6fa0ec0fca16a5ea3c03dce1d7116dad285ccf70ae84ee8f83af1f0293561cf89f10bedaf74a59263328d2f3db5386d1d02046cd472d2075",
   "791316600f07f5a9": "3920c301d3854c1d0fbeab9d1d0101a0dab95d410002c2b85cdced422d252cd395fb572f3f8d21a2c690bbf7ba085e0123640b50732dd0899070a3504c5e8283",
-  "7a44446bb44013b5": "5c00c3194d192cd259c60ed8dd7bd375bdf7953c4352cb7d92b5c6125331928f97d524b989951aa80d40903bc683489a30284ef403e4f5d651c09334fb89f9c3"
+  "7a44446bb44013b5": "5c00c3194d192cd259c60ed8dd7bd375bdf7953c4352cb7d92b5c6125331928f97d524b989951aa80d40903bc683489a30284ef403e4f5d651c09334fb89f9c3",
+  "f6174508f8e930fe": "3dea98edd99f33f9cae6982d4458c64575ccc7f575f786368ec3fe9f14272b92fb694f503db41e5b3cd1aa401384429323c782ba113668904c5bbee58eadaf11",
+  "d0ffaad42b97f5ba": "95362fc5601d431bd3bd9cd51f3f81b0eed846451d92e20f4d993068752b561315b2e5428bcd4b7cc8c6b96c56a201a0ac9bb6d95fcced89fdfa49311ae30b79"
  },
  "names": {
   "b46085569295d65f": [
@@ -1692,6 +1727,12 @@
   ],
   "7a44446bb44013b5": [
    "TEKKNO TRAIN"
+  ],
+  "f6174508f8e930fe": [
+   "SharkieRH"
+  ],
+  "d0ffaad42b97f5ba": [
+   "Inny74"
   ]
  },
  "steam": {
@@ -2438,6 +2479,30 @@
    "discord": "",
    "xp": 2935,
    "at": 1796639190
+  },
+  "f6174508f8e930fe": {
+   "pic": 1,
+   "car": 0,
+   "cards": 1,
+   "play_h": 0,
+   "name": "SharkieRH",
+   "bio": "",
+   "car_img": "aa560bfcb8cb098d83a6b206a21efcb3",
+   "discord": "",
+   "xp": 490,
+   "at": 1796925377
+  },
+  "d0ffaad42b97f5ba": {
+   "pic": 1,
+   "car": 4,
+   "cards": 0,
+   "play_h": 0,
+   "name": "Inny74",
+   "bio": "",
+   "car_img": "5f216aee0dcfd0d798022bf25da22f84",
+   "discord": "",
+   "xp": 0,
+   "at": 1796904208
   }
  },
  "bans": {},
@@ -2707,6 +2772,7 @@
   "w-2026-W50": "sunburst",
   "d-2026-12-08": "champion",
   "d-2026-12-09": "champion",
-  "d-2026-12-10": "champion"
+  "d-2026-12-10": "champion",
+  "d-2026-12-11": "champion"
  }
 }
