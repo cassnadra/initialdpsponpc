@@ -1,16 +1,16 @@
 {
- "now": 1797070601,
+ "now": 1797127319,
  "current": [
   {
-   "id": "d-2026-12-12",
+   "id": "d-2026-12-13",
    "kind": "daily",
-   "label": "Happogahara downhill, night",
-   "board": "happou-0",
-   "cond": "night",
-   "course": "happou",
+   "label": "Akina downhill, day",
+   "board": "akina-0",
+   "cond": "day",
+   "course": "akina",
    "dir": 0,
-   "start": 1797033600,
-   "end": 1797120000,
+   "start": 1797120000,
+   "end": 1797206400,
    "skin": "champion",
    "skin_name": "Champion",
    "drivers": 0,
@@ -34,19 +34,31 @@
  ],
  "recent": [
   {
-   "id": "d-2026-12-11",
+   "id": "d-2026-12-12",
    "kind": "daily",
-   "label": "Usui (reverse), night",
-   "board": "usui-1",
+   "label": "Happogahara downhill, night",
+   "board": "happou-0",
    "cond": "night",
-   "course": "usui",
-   "dir": 1,
-   "start": 1796947200,
-   "end": 1797033600,
+   "course": "happou",
+   "dir": 0,
+   "start": 1797033600,
+   "end": 1797120000,
    "skin": "champion",
    "skin_name": "Champion",
-   "drivers": 0,
-   "entries": []
+   "drivers": 1,
+   "entries": [
+    {
+     "rank": 1,
+     "pid": "c319e467741ae652",
+     "shown": "WafelTLD #c319",
+     "steam": "",
+     "name": "WafelTLD",
+     "time_ms": 218700,
+     "car": 0,
+     "date": "2026-12-12",
+     "ghost": "ghosts/ch/d-2026-12-12/c319e467741ae652.idg"
+    }
+   ]
   },
   {
    "id": "w-2026-W49",
@@ -77,6 +89,25 @@
   }
  ],
  "past": [
+  {
+   "id": "d-2026-12-12",
+   "kind": "daily",
+   "label": "Happogahara downhill, night",
+   "board": "happou-0",
+   "start": 1797033600,
+   "end": 1797120000,
+   "drivers": 1,
+   "podium": [
+    {
+     "rank": 1,
+     "pid": "c319e467741ae652",
+     "shown": "WafelTLD #c319",
+     "name": "WafelTLD",
+     "time_ms": 218700,
+     "car": 0
+    }
+   ]
+  },
   {
    "id": "d-2026-12-07",
    "kind": "daily",
