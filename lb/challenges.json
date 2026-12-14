@@ -1,6 +1,38 @@
 {
- "now": 1797177170,
+ "now": 1797227798,
  "current": [
+  {
+   "id": "d-2026-12-14",
+   "kind": "daily",
+   "label": "Shomaru downhill, night",
+   "board": "syoumaru-0",
+   "cond": "night",
+   "course": "syoumaru",
+   "dir": 0,
+   "start": 1797206400,
+   "end": 1797292800,
+   "skin": "champion",
+   "skin_name": "Champion",
+   "drivers": 0,
+   "entries": []
+  },
+  {
+   "id": "w-2026-W51",
+   "kind": "weekly",
+   "label": "Tsuchisaka uphill, day",
+   "board": "tuchisaka-1",
+   "cond": "day",
+   "course": "tuchisaka",
+   "dir": 1,
+   "start": 1797206400,
+   "end": 1797811200,
+   "skin": "sunburst",
+   "skin_name": "Sunburst",
+   "drivers": 0,
+   "entries": []
+  }
+ ],
+ "recent": [
   {
    "id": "d-2026-12-13",
    "kind": "daily",
@@ -30,62 +62,6 @@
    "skin_name": "Sunburst",
    "drivers": 0,
    "entries": []
-  }
- ],
- "recent": [
-  {
-   "id": "d-2026-12-12",
-   "kind": "daily",
-   "label": "Happogahara downhill, night",
-   "board": "happou-0",
-   "cond": "night",
-   "course": "happou",
-   "dir": 0,
-   "start": 1797033600,
-   "end": 1797120000,
-   "skin": "champion",
-   "skin_name": "Champion",
-   "drivers": 1,
-   "entries": [
-    {
-     "rank": 1,
-     "pid": "c319e467741ae652",
-     "shown": "WafelTLD #c319",
-     "steam": "",
-     "name": "WafelTLD",
-     "time_ms": 218700,
-     "car": 0,
-     "date": "2026-12-12",
-     "ghost": "ghosts/ch/d-2026-12-12/c319e467741ae652.idg"
-    }
-   ]
-  },
-  {
-   "id": "w-2026-W49",
-   "kind": "weekly",
-   "label": "Akina uphill, day",
-   "board": "akina-1",
-   "cond": "day",
-   "course": "akina",
-   "dir": 1,
-   "start": 1795996800,
-   "end": 1796601600,
-   "skin": "sunburst",
-   "skin_name": "Sunburst",
-   "drivers": 1,
-   "entries": [
-    {
-     "rank": 1,
-     "pid": "62673c9b4efc2bc9",
-     "shown": "Mendino #6267",
-     "steam": "",
-     "name": "Mendino",
-     "time_ms": 235566,
-     "car": 0,
-     "date": "2026-12-02",
-     "ghost": "ghosts/ch/w-2026-W49/62673c9b4efc2bc9.idg"
-    }
-   ]
   }
  ],
  "past": [
