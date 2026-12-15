@@ -1,5 +1,5 @@
 {
- "last_id": "1581416863303475300",
+ "last_id": "1582349997297500241",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -1802,10 +1802,10 @@
    "play_h": 11,
    "name": "Cassandra",
    "bio": "",
-   "car_img": "221c89a3b4d14aac810e4759439d8817",
+   "car_img": "ae8cd9b502dc7a73c50ce67cf945879a",
    "discord": "cassnadra",
-   "xp": 9581,
-   "at": 1795687781
+   "xp": 10528,
+   "at": 1797332037
   },
   "2ff94d72b41c145f": {
    "pic": 1,
@@ -2850,6 +2850,7 @@
   "d-2026-12-12": "champion",
   "d-2026-12-13": "champion",
   "d-2026-12-14": "champion",
-  "w-2026-W51": "sunburst"
+  "w-2026-W51": "sunburst",
+  "d-2026-12-15": "champion"
  }
 }
