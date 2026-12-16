@@ -1,5 +1,5 @@
 {
- "last_id": "1582349997297500241",
+ "last_id": "1582536323028357171",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -1607,7 +1607,8 @@
   "7a44446bb44013b5": "5c00c3194d192cd259c60ed8dd7bd375bdf7953c4352cb7d92b5c6125331928f97d524b989951aa80d40903bc683489a30284ef403e4f5d651c09334fb89f9c3",
   "f6174508f8e930fe": "3dea98edd99f33f9cae6982d4458c64575ccc7f575f786368ec3fe9f14272b92fb694f503db41e5b3cd1aa401384429323c782ba113668904c5bbee58eadaf11",
   "d0ffaad42b97f5ba": "95362fc5601d431bd3bd9cd51f3f81b0eed846451d92e20f4d993068752b561315b2e5428bcd4b7cc8c6b96c56a201a0ac9bb6d95fcced89fdfa49311ae30b79",
-  "c319e467741ae652": "412e4ce4e43b0620d4648c7d91a7e9b4edb5b5d257da3f49e8ce9d952daa310dc155d628fd324969270497e09739e13b7914e479b9359bf78d131acf35a44525"
+  "c319e467741ae652": "412e4ce4e43b0620d4648c7d91a7e9b4edb5b5d257da3f49e8ce9d952daa310dc155d628fd324969270497e09739e13b7914e479b9359bf78d131acf35a44525",
+  "c93367780d29ca97": "b8301968102910ae2001f4f2f790f7da9d01016eb3b6fbe811fc2f8ffcd350965ff55bcedef6d5e9714c9330953ee44963ab5b88de4b94e9c5b48fcdf753df91"
  },
  "names": {
   "b46085569295d65f": [
@@ -2556,6 +2557,18 @@
    "discord": "",
    "xp": 675,
    "at": 1797109561
+  },
+  "c93367780d29ca97": {
+   "pic": 1,
+   "car": 29,
+   "cards": 0,
+   "play_h": 0,
+   "name": "ifnx14",
+   "bio": "",
+   "car_img": "b7184e1e20db7fa687a933c8af00f282",
+   "discord": "",
+   "xp": 0,
+   "at": 1797376461
   }
  },
  "bans": {},
@@ -2851,6 +2864,7 @@
   "d-2026-12-13": "champion",
   "d-2026-12-14": "champion",
   "w-2026-W51": "sunburst",
-  "d-2026-12-15": "champion"
+  "d-2026-12-15": "champion",
+  "d-2026-12-16": "champion"
  }
 }
