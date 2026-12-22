@@ -2824,7 +2824,8 @@
      "ghost": "ghosts/ch/d-2026-12-07/7a44446bb44013b5.idg",
      "car_from_model": 1
     }
-   }
+   },
+   "ghosts_gone": true
   },
   "d-2026-12-12": {
    "kind": "daily",
@@ -2899,6 +2900,7 @@
   "d-2026-12-19": "champion",
   "d-2026-12-20": "champion",
   "d-2026-12-21": "champion",
-  "w-2026-W52": "sunburst"
+  "w-2026-W52": "sunburst",
+  "d-2026-12-22": "champion"
  }
 }
