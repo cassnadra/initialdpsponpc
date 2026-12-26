@@ -1,5 +1,5 @@
 {
- "now": 1798313107,
+ "now": 1798325607,
  "current": [
   {
    "id": "d-2026-12-26",
@@ -13,8 +13,20 @@
    "end": 1798329600,
    "skin": "champion",
    "skin_name": "Champion",
-   "drivers": 0,
-   "entries": []
+   "drivers": 1,
+   "entries": [
+    {
+     "rank": 1,
+     "pid": "97292effc2a2e57c",
+     "shown": "Revan Hawke #9729",
+     "steam": "",
+     "name": "Revan Hawke",
+     "time_ms": 175600,
+     "car": 24,
+     "date": "2026-12-26",
+     "ghost": "ghosts/ch/d-2026-12-26/97292effc2a2e57c.idg"
+    }
+   ]
   },
   {
    "id": "w-2026-W52",

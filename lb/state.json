@@ -1,5 +1,5 @@
 {
- "last_id": "1586464194830802967",
+ "last_id": "1586515255381725396",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -735,7 +735,8 @@
     7553.7,
     7542.0,
     7518.7,
-    7499.4
+    7499.4,
+    7546.5
    ],
    "entries": {
     "b46085569295d65f": {
@@ -776,6 +777,16 @@
      "date": "2026-12-12",
      "msg": "1581334638654259311",
      "ghost": "ghosts/akina-0/f6174508f8e930fe.idg",
+     "car_from_model": 1
+    },
+    "8ed6fe248cee6470": {
+     "name": "kisei64",
+     "time_ms": 197533,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-26",
+     "msg": "1586515255381725396",
+     "ghost": "ghosts/akina-0/8ed6fe248cee6470.idg",
      "car_from_model": 1
     }
    }
@@ -1067,7 +1078,8 @@
     5750.4,
     5735.0,
     5814.9,
-    5778.3
+    5778.3,
+    5751.3
    ],
    "entries": {
     "ea03af8d21d8415e": {
@@ -1158,6 +1170,16 @@
      "date": "2026-12-12",
      "msg": "1581331796975427686",
      "ghost": "ghosts/akagi-1/f6174508f8e930fe.idg",
+     "car_from_model": 1
+    },
+    "97292effc2a2e57c": {
+     "name": "Revan Hawke",
+     "time_ms": 175600,
+     "car": 24,
+     "game": "en",
+     "date": "2026-12-26",
+     "msg": "1586466324614221824",
+     "ghost": "ghosts/akagi-1/97292effc2a2e57c.idg",
      "car_from_model": 1
     }
    }
@@ -1665,7 +1687,8 @@
   "c319e467741ae652": "412e4ce4e43b0620d4648c7d91a7e9b4edb5b5d257da3f49e8ce9d952daa310dc155d628fd324969270497e09739e13b7914e479b9359bf78d131acf35a44525",
   "c93367780d29ca97": "b8301968102910ae2001f4f2f790f7da9d01016eb3b6fbe811fc2f8ffcd350965ff55bcedef6d5e9714c9330953ee44963ab5b88de4b94e9c5b48fcdf753df91",
   "c2a6714377d8ec9c": "aa6791c22abab6ad738ca4847978bcfebbd21b282f61a5a9a2570a6369a74eb3776ff270c02ef74cbb739b0cfc3decdc0081411040a59ee1547cd37c416e2dd6",
-  "97292effc2a2e57c": "cf4fa8d6a4f7f26cc8f05f66fb1e4bcda368d4f4dd6610fddf0777353fb697fa6125be57694807b6c8e9ae8d91b7c6034f99292297aeda96eda74d94055f3e75"
+  "97292effc2a2e57c": "cf4fa8d6a4f7f26cc8f05f66fb1e4bcda368d4f4dd6610fddf0777353fb697fa6125be57694807b6c8e9ae8d91b7c6034f99292297aeda96eda74d94055f3e75",
+  "8ed6fe248cee6470": "a25522d56c610265c39b703febc14dc36b041036a710930da8380494d6c6d6eedd1d3aed0cdcb1bf2592784f21cf1f91ed8beacbd03215b57eb0f62fa4fdd788"
  },
  "names": {
   "b46085569295d65f": [
@@ -1838,6 +1861,9 @@
   ],
   "97292effc2a2e57c": [
    "Revan Hawke"
+  ],
+  "8ed6fe248cee6470": [
+   "kisei64"
   ]
  },
  "steam": {
@@ -2648,14 +2674,26 @@
   "97292effc2a2e57c": {
    "pic": 1,
    "car": 24,
-   "cards": 2,
+   "cards": 4,
    "play_h": 0,
    "name": "Revan Hawke",
    "bio": "",
-   "car_img": "ca836f90992b2016f32265556cdadd8f",
+   "car_img": "96ff6f1816c88dec29bc24d4dc3b97c8",
    "discord": "",
-   "xp": 2509,
-   "at": 1798237501
+   "xp": 4648,
+   "at": 1798313239
+  },
+  "8ed6fe248cee6470": {
+   "pic": 1,
+   "car": 0,
+   "cards": 0,
+   "play_h": 0,
+   "name": "kisei64",
+   "bio": "",
+   "car_img": "18b35278a6ac69e423173e44a39baf7c",
+   "discord": "",
+   "xp": 0,
+   "at": 1798324344
   }
  },
  "bans": {},
@@ -2944,6 +2982,26 @@
      "date": "2026-12-25",
      "msg": "1586147527600636076",
      "ghost": "ghosts/ch/d-2026-12-25/97292effc2a2e57c.idg",
+     "car_from_model": 1
+    }
+   }
+  },
+  "d-2026-12-26": {
+   "kind": "daily",
+   "course": "akagi",
+   "dir": 1,
+   "cond": "day",
+   "board": "akagi-1",
+   "start": 1798243200,
+   "end": 1798329600,
+   "entries": {
+    "97292effc2a2e57c": {
+     "name": "Revan Hawke",
+     "time_ms": 175600,
+     "car": 24,
+     "date": "2026-12-26",
+     "msg": "1586466324614221824",
+     "ghost": "ghosts/ch/d-2026-12-26/97292effc2a2e57c.idg",
      "car_from_model": 1
     }
    }
