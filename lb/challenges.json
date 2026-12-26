@@ -1,16 +1,16 @@
 {
- "now": 1798236015,
+ "now": 1798250589,
  "current": [
   {
-   "id": "d-2026-12-25",
+   "id": "d-2026-12-26",
    "kind": "daily",
-   "label": "Shomaru uphill, day",
-   "board": "syoumaru-1",
+   "label": "Akagi uphill, day",
+   "board": "akagi-1",
    "cond": "day",
-   "course": "syoumaru",
+   "course": "akagi",
    "dir": 1,
-   "start": 1798156800,
-   "end": 1798243200,
+   "start": 1798243200,
+   "end": 1798329600,
    "skin": "champion",
    "skin_name": "Champion",
    "drivers": 0,
@@ -28,25 +28,49 @@
    "end": 1798416000,
    "skin": "sunburst",
    "skin_name": "Sunburst",
-   "drivers": 0,
-   "entries": []
+   "drivers": 1,
+   "entries": [
+    {
+     "rank": 1,
+     "pid": "97292effc2a2e57c",
+     "shown": "Revan Hawke #9729",
+     "steam": "",
+     "name": "Revan Hawke",
+     "time_ms": 184200,
+     "car": 24,
+     "date": "2026-12-25",
+     "ghost": "ghosts/ch/w-2026-W52/97292effc2a2e57c.idg"
+    }
+   ]
   }
  ],
  "recent": [
   {
-   "id": "d-2026-12-24",
+   "id": "d-2026-12-25",
    "kind": "daily",
-   "label": "Akina downhill, day",
-   "board": "akina-0",
+   "label": "Shomaru uphill, day",
+   "board": "syoumaru-1",
    "cond": "day",
-   "course": "akina",
-   "dir": 0,
-   "start": 1798070400,
-   "end": 1798156800,
+   "course": "syoumaru",
+   "dir": 1,
+   "start": 1798156800,
+   "end": 1798243200,
    "skin": "champion",
    "skin_name": "Champion",
-   "drivers": 0,
-   "entries": []
+   "drivers": 1,
+   "entries": [
+    {
+     "rank": 1,
+     "pid": "97292effc2a2e57c",
+     "shown": "Revan Hawke #9729",
+     "steam": "",
+     "name": "Revan Hawke",
+     "time_ms": 222733,
+     "car": 24,
+     "date": "2026-12-25",
+     "ghost": "ghosts/ch/d-2026-12-25/97292effc2a2e57c.idg"
+    }
+   ]
   },
   {
    "id": "w-2026-W51",
@@ -65,6 +89,25 @@
   }
  ],
  "past": [
+  {
+   "id": "d-2026-12-25",
+   "kind": "daily",
+   "label": "Shomaru uphill, day",
+   "board": "syoumaru-1",
+   "start": 1798156800,
+   "end": 1798243200,
+   "drivers": 1,
+   "podium": [
+    {
+     "rank": 1,
+     "pid": "97292effc2a2e57c",
+     "shown": "Revan Hawke #9729",
+     "name": "Revan Hawke",
+     "time_ms": 222733,
+     "car": 24
+    }
+   ]
+  },
   {
    "id": "d-2026-12-12",
    "kind": "daily",

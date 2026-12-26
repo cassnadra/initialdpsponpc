@@ -1,5 +1,5 @@
 {
- "last_id": "1585307546623803603",
+ "last_id": "1586147785915506769",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -257,7 +257,6 @@
     -1.7999999523162842
    ],
    "lens": [
-    9741.3,
     9665.7,
     9722.0,
     9635.9,
@@ -306,7 +305,8 @@
     9757.6,
     9805.1,
     9783.8,
-    9791.8
+    9791.8,
+    9727.5
    ],
    "entries": {
     "b46085569295d65f": {
@@ -708,6 +708,16 @@
      "msg": "1584041120352960634",
      "ghost": "ghosts/myougi-0/c2a6714377d8ec9c.idg",
      "car_from_model": 1
+    },
+    "97292effc2a2e57c": {
+     "name": "Revan Hawke",
+     "time_ms": 185833,
+     "car": 24,
+     "game": "en",
+     "date": "2026-12-25",
+     "msg": "1586144919414767668",
+     "ghost": "ghosts/myougi-0/97292effc2a2e57c.idg",
+     "car_from_model": 1
     }
    }
   },
@@ -801,7 +811,8 @@
     9765.3,
     9708.1,
     9803.6,
-    9807.2
+    9807.2,
+    9710.0
    ],
    "entries": {
     "b46085569295d65f": {
@@ -1022,6 +1033,16 @@
      "date": "2026-12-07",
      "msg": "1579438624569823374",
      "ghost": "ghosts/myougi-1/7a44446bb44013b5.idg",
+     "car_from_model": 1
+    },
+    "97292effc2a2e57c": {
+     "name": "Revan Hawke",
+     "time_ms": 184200,
+     "car": 24,
+     "game": "en",
+     "date": "2026-12-25",
+     "msg": "1586146246282969199",
+     "ghost": "ghosts/myougi-1/97292effc2a2e57c.idg",
      "car_from_model": 1
     }
    }
@@ -1531,6 +1552,30 @@
      "car_from_model": 1
     }
    }
+  },
+  "syoumaru-1": {
+   "course": "syoumaru",
+   "label": "Syoumaru uphill",
+   "start": [
+    1993.0999755859375,
+    399.9930114746094,
+    -1931.9100341796875
+   ],
+   "lens": [
+    5786.4
+   ],
+   "entries": {
+    "97292effc2a2e57c": {
+     "name": "Revan Hawke",
+     "time_ms": 222733,
+     "car": 24,
+     "game": "en",
+     "date": "2026-12-25",
+     "msg": "1586147527600636076",
+     "ghost": "ghosts/syoumaru-1/97292effc2a2e57c.idg",
+     "car_from_model": 1
+    }
+   }
   }
  },
  "keys": {
@@ -1619,7 +1664,8 @@
   "d0ffaad42b97f5ba": "95362fc5601d431bd3bd9cd51f3f81b0eed846451d92e20f4d993068752b561315b2e5428bcd4b7cc8c6b96c56a201a0ac9bb6d95fcced89fdfa49311ae30b79",
   "c319e467741ae652": "412e4ce4e43b0620d4648c7d91a7e9b4edb5b5d257da3f49e8ce9d952daa310dc155d628fd324969270497e09739e13b7914e479b9359bf78d131acf35a44525",
   "c93367780d29ca97": "b8301968102910ae2001f4f2f790f7da9d01016eb3b6fbe811fc2f8ffcd350965ff55bcedef6d5e9714c9330953ee44963ab5b88de4b94e9c5b48fcdf753df91",
-  "c2a6714377d8ec9c": "aa6791c22abab6ad738ca4847978bcfebbd21b282f61a5a9a2570a6369a74eb3776ff270c02ef74cbb739b0cfc3decdc0081411040a59ee1547cd37c416e2dd6"
+  "c2a6714377d8ec9c": "aa6791c22abab6ad738ca4847978bcfebbd21b282f61a5a9a2570a6369a74eb3776ff270c02ef74cbb739b0cfc3decdc0081411040a59ee1547cd37c416e2dd6",
+  "97292effc2a2e57c": "cf4fa8d6a4f7f26cc8f05f66fb1e4bcda368d4f4dd6610fddf0777353fb697fa6125be57694807b6c8e9ae8d91b7c6034f99292297aeda96eda74d94055f3e75"
  },
  "names": {
   "b46085569295d65f": [
@@ -1789,6 +1835,9 @@
   ],
   "c2a6714377d8ec9c": [
    "cloudz"
+  ],
+  "97292effc2a2e57c": [
+   "Revan Hawke"
   ]
  },
  "steam": {
@@ -2595,6 +2644,18 @@
    "discord": "",
    "xp": 546,
    "at": 1797735706
+  },
+  "97292effc2a2e57c": {
+   "pic": 1,
+   "car": 24,
+   "cards": 2,
+   "play_h": 0,
+   "name": "Revan Hawke",
+   "bio": "",
+   "car_img": "ca836f90992b2016f32265556cdadd8f",
+   "discord": "",
+   "xp": 2509,
+   "at": 1798237501
   }
  },
  "bans": {},
@@ -2846,6 +2907,46 @@
      "car_from_model": 1
     }
    }
+  },
+  "w-2026-W52": {
+   "kind": "weekly",
+   "course": "myougi",
+   "dir": 1,
+   "cond": "day",
+   "board": "myougi-1",
+   "start": 1797811200,
+   "end": 1798416000,
+   "entries": {
+    "97292effc2a2e57c": {
+     "name": "Revan Hawke",
+     "time_ms": 184200,
+     "car": 24,
+     "date": "2026-12-25",
+     "msg": "1586146246282969199",
+     "ghost": "ghosts/ch/w-2026-W52/97292effc2a2e57c.idg",
+     "car_from_model": 1
+    }
+   }
+  },
+  "d-2026-12-25": {
+   "kind": "daily",
+   "course": "syoumaru",
+   "dir": 1,
+   "cond": "day",
+   "board": "syoumaru-1",
+   "start": 1798156800,
+   "end": 1798243200,
+   "entries": {
+    "97292effc2a2e57c": {
+     "name": "Revan Hawke",
+     "time_ms": 222733,
+     "car": 24,
+     "date": "2026-12-25",
+     "msg": "1586147527600636076",
+     "ghost": "ghosts/ch/d-2026-12-25/97292effc2a2e57c.idg",
+     "car_from_model": 1
+    }
+   }
   }
  },
  "ch_skins": {
@@ -2904,6 +3005,7 @@
   "d-2026-12-22": "champion",
   "d-2026-12-23": "champion",
   "d-2026-12-24": "champion",
-  "d-2026-12-25": "champion"
+  "d-2026-12-25": "champion",
+  "d-2026-12-26": "champion"
  }
 }
