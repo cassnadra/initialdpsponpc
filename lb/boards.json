@@ -314,10 +314,10 @@
     "steam": "",
     "steam_verified": false,
     "name": "kisei64",
-    "time_ms": 190066,
+    "time_ms": 190000,
     "car": 0,
     "game": "jp",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "ghost": "ghosts/akina-0/8ed6fe248cee6470.idg"
    },
    {
@@ -514,6 +514,19 @@
    },
    {
     "rank": 2,
+    "pid": "8ed6fe248cee6470",
+    "shown": "kisei64 #8ed6",
+    "steam": "",
+    "steam_verified": false,
+    "name": "kisei64",
+    "time_ms": 180966,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-27",
+    "ghost": "ghosts/myougi-0/8ed6fe248cee6470.idg"
+   },
+   {
+    "rank": 3,
     "pid": "b46085569295d65f",
     "shown": "Cassandra (Steam)",
     "steam": "76561198289153961",
@@ -526,7 +539,7 @@
     "ghost": "ghosts/myougi-0/b46085569295d65f.idg"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "pid": "7a44446bb44013b5",
     "shown": "TEKKNO TRAIN #7a44",
     "steam": "",
@@ -539,7 +552,7 @@
     "ghost": "ghosts/myougi-0/7a44446bb44013b5.idg"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "pid": "bea21af9c6bf95f3",
     "shown": "qfqr #bea2",
     "steam": "",
@@ -552,7 +565,7 @@
     "ghost": "ghosts/myougi-0/bea21af9c6bf95f3.idg"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "pid": "5168fd241b77a365",
     "shown": "BLACKLIST #5168",
     "steam": "",
@@ -565,7 +578,7 @@
     "ghost": "ghosts/myougi-0/5168fd241b77a365.idg"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "pid": "de1bb77e992ca1a9",
     "shown": "Sleevee #de1b",
     "steam": "",
@@ -578,7 +591,7 @@
     "ghost": "ghosts/myougi-0/de1bb77e992ca1a9.idg"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "pid": "aafb3d604c35ec8f",
     "shown": "10:30 PM.mus #aafb",
     "steam": "",
@@ -591,7 +604,7 @@
     "ghost": "ghosts/myougi-0/aafb3d604c35ec8f.idg"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "pid": "f81adc2ff759ed26",
     "shown": "sirex #f81a",
     "steam": "",
@@ -604,7 +617,7 @@
     "ghost": "ghosts/myougi-0/f81adc2ff759ed26.idg"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "pid": "97292effc2a2e57c",
     "shown": "Revan Hawke #9729",
     "steam": "",
@@ -617,7 +630,7 @@
     "ghost": "ghosts/myougi-0/97292effc2a2e57c.idg"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "pid": "fb6457d17ea6e509",
     "shown": "SeAshe #fb64",
     "steam": "",
@@ -630,7 +643,7 @@
     "ghost": "ghosts/myougi-0/fb6457d17ea6e509.idg"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "pid": "52143161d65181cd",
     "shown": "+Rockman+ #5214",
     "steam": "",
@@ -643,7 +656,7 @@
     "ghost": "ghosts/myougi-0/52143161d65181cd.idg"
    },
    {
-    "rank": 12,
+    "rank": 13,
     "pid": "5796e19e5d90fa1b",
     "shown": "yodasao #5796",
     "steam": "",
@@ -656,7 +669,7 @@
     "ghost": "ghosts/myougi-0/5796e19e5d90fa1b.idg"
    },
    {
-    "rank": 13,
+    "rank": 14,
     "pid": "ea03af8d21d8415e",
     "shown": "Alex.Kirch (Steam)",
     "steam": "76561198064983234",
@@ -669,7 +682,7 @@
     "ghost": "ghosts/myougi-0/ea03af8d21d8415e.idg"
    },
    {
-    "rank": 14,
+    "rank": 15,
     "pid": "47c25ae57813d486",
     "shown": "malhems teams #47c2",
     "steam": "",
@@ -682,7 +695,7 @@
     "ghost": "ghosts/myougi-0/47c25ae57813d486.idg"
    },
    {
-    "rank": 15,
+    "rank": 16,
     "pid": "de3075b68c60a06b",
     "shown": "GARAXE #de30",
     "steam": "",
@@ -695,7 +708,7 @@
     "ghost": "ghosts/myougi-0/de3075b68c60a06b.idg"
    },
    {
-    "rank": 16,
+    "rank": 17,
     "pid": "062910041e786c15",
     "shown": "Icipher #0629",
     "steam": "",
@@ -708,7 +721,7 @@
     "ghost": "ghosts/myougi-0/062910041e786c15.idg"
    },
    {
-    "rank": 17,
+    "rank": 18,
     "pid": "9c0d5663561cbe20",
     "shown": "xzhb #9c0d",
     "steam": "",
@@ -721,7 +734,7 @@
     "ghost": "ghosts/myougi-0/9c0d5663561cbe20.idg"
    },
    {
-    "rank": 18,
+    "rank": 19,
     "pid": "798da52dbb827e1c",
     "shown": "PRZ2K0 #798d",
     "steam": "",
@@ -734,7 +747,7 @@
     "ghost": "ghosts/myougi-0/798da52dbb827e1c.idg"
    },
    {
-    "rank": 19,
+    "rank": 20,
     "pid": "8e25cd5465651786",
     "shown": "VVarcolac #8e25",
     "steam": "",
@@ -747,7 +760,7 @@
     "ghost": "ghosts/myougi-0/8e25cd5465651786.idg"
    },
    {
-    "rank": 20,
+    "rank": 21,
     "pid": "cb291afb8872aabc",
     "shown": "MATphantom #cb29",
     "steam": "",
@@ -760,7 +773,7 @@
     "ghost": "ghosts/myougi-0/cb291afb8872aabc.idg"
    },
    {
-    "rank": 21,
+    "rank": 22,
     "pid": "4e2bd6030b8bfbec",
     "shown": "a2dam12 #4e2b",
     "steam": "",
@@ -773,7 +786,7 @@
     "ghost": "ghosts/myougi-0/4e2bd6030b8bfbec.idg"
    },
    {
-    "rank": 22,
+    "rank": 23,
     "pid": "963ca3a4a77a38f7",
     "shown": "Din_Lin #963c",
     "steam": "",
@@ -786,7 +799,7 @@
     "ghost": "ghosts/myougi-0/963ca3a4a77a38f7.idg"
    },
    {
-    "rank": 23,
+    "rank": 24,
     "pid": "23f293906b0ffd82",
     "shown": "Sora #23f2",
     "steam": "",
@@ -799,7 +812,7 @@
     "ghost": "ghosts/myougi-0/23f293906b0ffd82.idg"
    },
    {
-    "rank": 24,
+    "rank": 25,
     "pid": "741935540f631fb4",
     "shown": "Penguin #7419",
     "steam": "",
@@ -812,7 +825,7 @@
     "ghost": "ghosts/myougi-0/741935540f631fb4.idg"
    },
    {
-    "rank": 25,
+    "rank": 26,
     "pid": "e0fc86715d74f22f",
     "shown": "Jonas Savimbi #e0fc",
     "steam": "",
@@ -825,7 +838,7 @@
     "ghost": "ghosts/myougi-0/e0fc86715d74f22f.idg"
    },
    {
-    "rank": 26,
+    "rank": 27,
     "pid": "c2a6714377d8ec9c",
     "shown": "cloudz #c2a6",
     "steam": "",
@@ -838,7 +851,7 @@
     "ghost": "ghosts/myougi-0/c2a6714377d8ec9c.idg"
    },
    {
-    "rank": 27,
+    "rank": 28,
     "pid": "0bbe2ad8c59307dd",
     "shown": "BusterWolf #0bbe",
     "steam": "",
@@ -851,7 +864,7 @@
     "ghost": "ghosts/myougi-0/0bbe2ad8c59307dd.idg"
    },
    {
-    "rank": 28,
+    "rank": 29,
     "pid": "529517e62d548ca6",
     "shown": "Mento #5295",
     "steam": "",
@@ -864,7 +877,7 @@
     "ghost": "ghosts/myougi-0/529517e62d548ca6.idg"
    },
    {
-    "rank": 29,
+    "rank": 30,
     "pid": "ec39ad52dee6b67e",
     "shown": "Mainha #ec39",
     "steam": "",
@@ -877,7 +890,7 @@
     "ghost": "ghosts/myougi-0/ec39ad52dee6b67e.idg"
    },
    {
-    "rank": 30,
+    "rank": 31,
     "pid": "593a3d58166531d0",
     "shown": "Swag_l1mitless #593a",
     "steam": "",
@@ -890,7 +903,7 @@
     "ghost": "ghosts/myougi-0/593a3d58166531d0.idg"
    },
    {
-    "rank": 31,
+    "rank": 32,
     "pid": "dd0ff6704e4ed00e",
     "shown": "ADZ #dd0f",
     "steam": "",
@@ -903,7 +916,7 @@
     "ghost": "ghosts/myougi-0/dd0ff6704e4ed00e.idg"
    },
    {
-    "rank": 32,
+    "rank": 33,
     "pid": "23a1d569341162c9",
     "shown": "SupaChill #23a1",
     "steam": "",
@@ -916,7 +929,7 @@
     "ghost": "ghosts/myougi-0/23a1d569341162c9.idg"
    },
    {
-    "rank": 33,
+    "rank": 34,
     "pid": "f270b90d4fd3f4b3",
     "shown": "Vulveeta #f270",
     "steam": "",
@@ -929,7 +942,7 @@
     "ghost": "ghosts/myougi-0/f270b90d4fd3f4b3.idg"
    },
    {
-    "rank": 34,
+    "rank": 35,
     "pid": "d11124014e323aa6",
     "shown": "BL4ck0uT _YuGi #d111",
     "steam": "",
@@ -942,7 +955,7 @@
     "ghost": "ghosts/myougi-0/d11124014e323aa6.idg"
    },
    {
-    "rank": 35,
+    "rank": 36,
     "pid": "791316600f07f5a9",
     "shown": "Axe #7913",
     "steam": "",
@@ -955,7 +968,7 @@
     "ghost": "ghosts/myougi-0/791316600f07f5a9.idg"
    },
    {
-    "rank": 36,
+    "rank": 37,
     "pid": "55f9aa565f92c636",
     "shown": "XShadowVileX #55f9",
     "steam": "",
@@ -968,7 +981,7 @@
     "ghost": "ghosts/myougi-0/55f9aa565f92c636.idg"
    },
    {
-    "rank": 37,
+    "rank": 38,
     "pid": "7876c31e772509fa",
     "shown": "red #7876",
     "steam": "",
@@ -981,7 +994,7 @@
     "ghost": "ghosts/myougi-0/7876c31e772509fa.idg"
    },
    {
-    "rank": 38,
+    "rank": 39,
     "pid": "d12b5b8cd5ac2eef",
     "shown": "sons of flowers #d12b",
     "steam": "",
@@ -994,7 +1007,7 @@
     "ghost": "ghosts/myougi-0/d12b5b8cd5ac2eef.idg"
    },
    {
-    "rank": 39,
+    "rank": 40,
     "pid": "39d5ce16112c1a3b",
     "shown": "Awarer #39d5",
     "steam": "",
@@ -1007,7 +1020,7 @@
     "ghost": "ghosts/myougi-0/39d5ce16112c1a3b.idg"
    },
    {
-    "rank": 40,
+    "rank": 41,
     "pid": "97d81cce5feec2e7",
     "shown": "LoLaTiOn #97d8",
     "steam": "",
@@ -1020,7 +1033,7 @@
     "ghost": "ghosts/myougi-0/97d81cce5feec2e7.idg"
    },
    {
-    "rank": 41,
+    "rank": 42,
     "pid": "7ebdce6451cadddd",
     "shown": "Seeg #7ebd",
     "steam": "",
@@ -1453,6 +1466,19 @@
   "entries": [
    {
     "rank": 1,
+    "pid": "8ed6fe248cee6470",
+    "shown": "kisei64 #8ed6",
+    "steam": "",
+    "steam_verified": false,
+    "name": "kisei64",
+    "time_ms": 176866,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-27",
+    "ghost": "ghosts/usui-0/8ed6fe248cee6470.idg"
+   },
+   {
+    "rank": 2,
     "pid": "5168fd241b77a365",
     "shown": "BLACKLIST #5168",
     "steam": "",
@@ -1465,7 +1491,7 @@
     "ghost": "ghosts/usui-0/5168fd241b77a365.idg"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "pid": "ea03af8d21d8415e",
     "shown": "Alex.Kirch (Steam)",
     "steam": "76561198064983234",
@@ -1478,7 +1504,7 @@
     "ghost": "ghosts/usui-0/ea03af8d21d8415e.idg"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "pid": "b46085569295d65f",
     "shown": "Cassandra (Steam)",
     "steam": "76561198289153961",
@@ -1491,7 +1517,7 @@
     "ghost": "ghosts/usui-0/b46085569295d65f.idg"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "pid": "7bef37ad91d8806b",
     "shown": "Giogio #7bef",
     "steam": "",
@@ -1504,7 +1530,7 @@
     "ghost": "ghosts/usui-0/7bef37ad91d8806b.idg"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "pid": "798da52dbb827e1c",
     "shown": "PRZ2K0 #798d",
     "steam": "",
@@ -1517,7 +1543,7 @@
     "ghost": "ghosts/usui-0/798da52dbb827e1c.idg"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "pid": "de3075b68c60a06b",
     "shown": "GARAXE #de30",
     "steam": "",
@@ -1530,7 +1556,7 @@
     "ghost": "ghosts/usui-0/de3075b68c60a06b.idg"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "pid": "fb6457d17ea6e509",
     "shown": "SeAshe #fb64",
     "steam": "",
@@ -1543,7 +1569,7 @@
     "ghost": "ghosts/usui-0/fb6457d17ea6e509.idg"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "pid": "cb291afb8872aabc",
     "shown": "MATphantom #cb29",
     "steam": "",
@@ -1556,7 +1582,7 @@
     "ghost": "ghosts/usui-0/cb291afb8872aabc.idg"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "pid": "8bdc45452680df48",
     "shown": "VVarcolac #8bdc",
     "steam": "",
@@ -1569,7 +1595,7 @@
     "ghost": "ghosts/usui-0/8bdc45452680df48.idg"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "pid": "2ff94d72b41c145f",
     "shown": "AFK (Steam)",
     "steam": "76561198259702682",
@@ -1582,7 +1608,7 @@
     "ghost": "ghosts/usui-0/2ff94d72b41c145f.idg"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "pid": "7a44446bb44013b5",
     "shown": "TEKKNO TRAIN #7a44",
     "steam": "",
