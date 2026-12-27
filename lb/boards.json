@@ -18,6 +18,19 @@
    },
    {
     "rank": 2,
+    "pid": "8ed6fe248cee6470",
+    "shown": "kisei64 #8ed6",
+    "steam": "",
+    "steam_verified": false,
+    "name": "kisei64",
+    "time_ms": 153366,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-26",
+    "ghost": "ghosts/akagi-0/8ed6fe248cee6470.idg"
+   },
+   {
+    "rank": 3,
     "pid": "5168fd241b77a365",
     "shown": "BLACKLIST #5168",
     "steam": "",
@@ -30,7 +43,7 @@
     "ghost": "ghosts/akagi-0/5168fd241b77a365.idg"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "pid": "f6174508f8e930fe",
     "shown": "SharkieRH #f617",
     "steam": "",
@@ -43,7 +56,7 @@
     "ghost": "ghosts/akagi-0/f6174508f8e930fe.idg"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "pid": "de3075b68c60a06b",
     "shown": "GARAXE #de30",
     "steam": "",
@@ -56,7 +69,7 @@
     "ghost": "ghosts/akagi-0/de3075b68c60a06b.idg"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "pid": "ea03af8d21d8415e",
     "shown": "Alex.Kirch (Steam)",
     "steam": "76561198064983234",
@@ -69,7 +82,7 @@
     "ghost": "ghosts/akagi-0/ea03af8d21d8415e.idg"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "pid": "d0ffaad42b97f5ba",
     "shown": "Inny74 #d0ff",
     "steam": "",
@@ -82,7 +95,7 @@
     "ghost": "ghosts/akagi-0/d0ffaad42b97f5ba.idg"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "pid": "d8e9402c172d126a",
     "shown": "Lone #d8e9",
     "steam": "",
@@ -95,7 +108,7 @@
     "ghost": "ghosts/akagi-0/d8e9402c172d126a.idg"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "pid": "7a44446bb44013b5",
     "shown": "TEKKNO TRAIN #7a44",
     "steam": "",
@@ -296,6 +309,19 @@
   "entries": [
    {
     "rank": 1,
+    "pid": "8ed6fe248cee6470",
+    "shown": "kisei64 #8ed6",
+    "steam": "",
+    "steam_verified": false,
+    "name": "kisei64",
+    "time_ms": 190066,
+    "car": 0,
+    "game": "jp",
+    "date": "2026-12-26",
+    "ghost": "ghosts/akina-0/8ed6fe248cee6470.idg"
+   },
+   {
+    "rank": 2,
     "pid": "b46085569295d65f",
     "shown": "Cassandra (Steam)",
     "steam": "76561198289153961",
@@ -308,7 +334,7 @@
     "ghost": "ghosts/akina-0/b46085569295d65f.idg"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "pid": "5168fd241b77a365",
     "shown": "BLACKLIST #5168",
     "steam": "",
@@ -319,19 +345,6 @@
     "game": "en",
     "date": "2026-11-12",
     "ghost": "ghosts/akina-0/5168fd241b77a365.idg"
-   },
-   {
-    "rank": 3,
-    "pid": "8ed6fe248cee6470",
-    "shown": "kisei64 #8ed6",
-    "steam": "",
-    "steam_verified": false,
-    "name": "kisei64",
-    "time_ms": 197533,
-    "car": 0,
-    "game": "jp",
-    "date": "2026-12-26",
-    "ghost": "ghosts/akina-0/8ed6fe248cee6470.idg"
    },
    {
     "rank": 4,

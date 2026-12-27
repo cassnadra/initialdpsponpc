@@ -1,5 +1,5 @@
 {
- "last_id": "1586515255381725396",
+ "last_id": "1586530552217866322",
  "boards": {
   "akagi-0": {
    "course": "akagi",
@@ -21,7 +21,8 @@
     5822.2,
     5845.3,
     5748.7,
-    5762.1
+    5762.1,
+    5790.4
    ],
    "entries": {
     "b46085569295d65f": {
@@ -102,6 +103,16 @@
      "date": "2026-12-12",
      "msg": "1581333480799866881",
      "ghost": "ghosts/akagi-0/f6174508f8e930fe.idg",
+     "car_from_model": 1
+    },
+    "8ed6fe248cee6470": {
+     "name": "kisei64",
+     "time_ms": 153366,
+     "car": 0,
+     "game": "jp",
+     "date": "2026-12-26",
+     "msg": "1586525321908322394",
+     "ghost": "ghosts/akagi-0/8ed6fe248cee6470.idg",
      "car_from_model": 1
     }
    }
@@ -736,7 +747,10 @@
     7542.0,
     7518.7,
     7499.4,
-    7546.5
+    7546.5,
+    7518.3,
+    7536.5,
+    7523.4
    ],
    "entries": {
     "b46085569295d65f": {
@@ -781,11 +795,11 @@
     },
     "8ed6fe248cee6470": {
      "name": "kisei64",
-     "time_ms": 197533,
+     "time_ms": 190066,
      "car": 0,
      "game": "jp",
      "date": "2026-12-26",
-     "msg": "1586515255381725396",
+     "msg": "1586523313037906064",
      "ghost": "ghosts/akina-0/8ed6fe248cee6470.idg",
      "car_from_model": 1
     }
@@ -2686,14 +2700,14 @@
   "8ed6fe248cee6470": {
    "pic": 1,
    "car": 0,
-   "cards": 0,
-   "play_h": 0,
+   "cards": 2,
+   "play_h": 1,
    "name": "kisei64",
    "bio": "",
-   "car_img": "18b35278a6ac69e423173e44a39baf7c",
+   "car_img": "9c3134299c58dfc083a4dba1d7bf9acb",
    "discord": "",
-   "xp": 0,
-   "at": 1798324344
+   "xp": 5988,
+   "at": 1798328759
   }
  },
  "bans": {},
@@ -2944,7 +2958,8 @@
      "ghost": "ghosts/ch/d-2026-12-12/c319e467741ae652.idg",
      "car_from_model": 1
     }
-   }
+   },
+   "ghosts_gone": true
   },
   "w-2026-W52": {
    "kind": "weekly",
@@ -3064,6 +3079,7 @@
   "d-2026-12-23": "champion",
   "d-2026-12-24": "champion",
   "d-2026-12-25": "champion",
-  "d-2026-12-26": "champion"
+  "d-2026-12-26": "champion",
+  "d-2026-12-27": "champion"
  }
 }
