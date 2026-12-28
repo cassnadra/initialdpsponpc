@@ -66,13 +66,14 @@
  "97292effc2a2e57c": {
   "skins": [
    "flames",
-   "champion"
+   "champion",
+   "sunburst"
   ],
-  "streak": 2,
+  "streak": 0,
   "dailies": 2,
   "weeklies": 1,
   "daily_wins": 2,
-  "weekly_wins": 0
+  "weekly_wins": 1
  },
  "f341e22f0a0d3a93": {
   "skins": [

@@ -1,6 +1,38 @@
 {
- "now": 1798413994,
+ "now": 1798426826,
  "current": [
+  {
+   "id": "d-2026-12-28",
+   "kind": "daily",
+   "label": "Usui, night",
+   "board": "usui-0",
+   "cond": "night",
+   "course": "usui",
+   "dir": 0,
+   "start": 1798416000,
+   "end": 1798502400,
+   "skin": "champion",
+   "skin_name": "Champion",
+   "drivers": 0,
+   "entries": []
+  },
+  {
+   "id": "w-2026-W53",
+   "kind": "weekly",
+   "label": "Akina uphill, day",
+   "board": "akina-1",
+   "cond": "day",
+   "course": "akina",
+   "dir": 1,
+   "start": 1798416000,
+   "end": 1799020800,
+   "skin": "sunburst",
+   "skin_name": "Sunburst",
+   "drivers": 0,
+   "entries": []
+  }
+ ],
+ "recent": [
   {
    "id": "d-2026-12-27",
    "kind": "daily",
@@ -44,51 +76,26 @@
    ]
   }
  ],
- "recent": [
+ "past": [
   {
-   "id": "d-2026-12-26",
-   "kind": "daily",
-   "label": "Akagi uphill, day",
-   "board": "akagi-1",
-   "cond": "day",
-   "course": "akagi",
-   "dir": 1,
-   "start": 1798243200,
-   "end": 1798329600,
-   "skin": "champion",
-   "skin_name": "Champion",
+   "id": "w-2026-W52",
+   "kind": "weekly",
+   "label": "Myogi (reverse), day",
+   "board": "myougi-1",
+   "start": 1797811200,
+   "end": 1798416000,
    "drivers": 1,
-   "entries": [
+   "podium": [
     {
      "rank": 1,
      "pid": "97292effc2a2e57c",
      "shown": "Revan Hawke #9729",
-     "steam": "",
      "name": "Revan Hawke",
-     "time_ms": 175600,
-     "car": 24,
-     "date": "2026-12-26",
-     "ghost": "ghosts/ch/d-2026-12-26/97292effc2a2e57c.idg"
+     "time_ms": 184200,
+     "car": 24
     }
    ]
   },
-  {
-   "id": "w-2026-W51",
-   "kind": "weekly",
-   "label": "Tsuchisaka uphill, day",
-   "board": "tuchisaka-1",
-   "cond": "day",
-   "course": "tuchisaka",
-   "dir": 1,
-   "start": 1797206400,
-   "end": 1797811200,
-   "skin": "sunburst",
-   "skin_name": "Sunburst",
-   "drivers": 0,
-   "entries": []
-  }
- ],
- "past": [
   {
    "id": "d-2026-12-26",
    "kind": "daily",
