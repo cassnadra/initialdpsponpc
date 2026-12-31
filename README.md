@@ -29,6 +29,8 @@ supplies all game data; nothing is redistributed.
 - For online features: Steam (for room/quick match) — optional.
 - GPU with D3D11 support.
 
+**Linux:** a native Linux port by cxlxdiu, built from this port's source: [cxlxdiu/initialdpsponpc](https://github.com/cxlxdiu/initialdpsponpc) (SDL2 + GLES3, no Wine; online features and the F1 menu are not in it yet). Separate project - report its issues there.
+
 ## Quick start
 
 1. Put the ISO in the game folder (next to `initiald.exe`).
