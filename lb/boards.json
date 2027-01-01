@@ -463,6 +463,19 @@
   "entries": [
    {
     "rank": 1,
+    "pid": "8ed6fe248cee6470",
+    "shown": "kisei64 #8ed6",
+    "steam": "",
+    "steam_verified": false,
+    "name": "kisei64",
+    "time_ms": 187400,
+    "car": 19,
+    "game": "jp",
+    "date": "2027-01-01",
+    "ghost": "ghosts/iroha-0/8ed6fe248cee6470.idg"
+   },
+   {
+    "rank": 2,
     "pid": "b46085569295d65f",
     "shown": "Cassandra (Steam)",
     "steam": "76561198289153961",
